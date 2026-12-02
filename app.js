@@ -180,7 +180,7 @@ const DAYS = (() => {
       });
     }
     if (d.id === '2027-01-02') {
-      return Object.assign({}, d, { nota: 'Um programa só: café da manhã no hotel, almoço nas Galeries Lafayette e transfer às 15h10 para estar em Orly às 16h00. Nada de museu nem ingresso — quem manda no dia é o transfer, não a ida.' });
+      return Object.assign({}, d, { nota: 'Um programa só: café da manhã no hotel, almoço nas Galeries Lafayette e Uber às 15h10 para estar em Orly às 16h00. Nada de museu nem ingresso — quem manda no dia é o horário do Uber, não a ida.' });
     }
     return d;
   });
@@ -190,22 +190,22 @@ const dayOf = id => DAYS.find(d => d.id === id);
 
 // O que precisa ser comprado ou reservado para cada data.
 const PENDENCIAS = {
-  '2026-12-11': ['Cartões Viva Viagem com Zapping, na máquina do Rossio — o transfer do aeroporto já está contratado', 'Almoço na Casa do Alentejo e jantar no Trama — reservados'],
+  '2026-12-11': ['Cartões Viva Viagem com Zapping, na máquina do Rossio — do aeroporto ao hotel é Uber, nada a comprar', 'Almoço na Casa do Alentejo e jantar no Trama — reservados'],
   '2026-12-12': ['Ingresso do Castelo de São Jorge, comprado online na véspera — o do Oceanário já está comprado'],
   '2026-12-15': ['Reserva de mesa no app da Disneyland Paris'],
   '2026-12-17': ['Le Son de la Terre 18h50 — a Torre Eiffel (10h30, até o topo) e o cruzeiro do Sena já estão comprados'],
-  '2026-12-18': ['Nada a comprar: o TGV, o bilhete Basel → Interlaken, a reserva de assento do panorâmico e o transfer até a Gare de Lyon já estão resolvidos', 'Pedir a Interlaken Guest Card no check-in'],
+  '2026-12-18': ['Nada a comprar: o TGV, o bilhete Basel → Interlaken, e a reserva de assento do panorâmico já estão resolvidos; até a Gare de Lyon é Uber às 05h45', 'Pedir a Interlaken Guest Card no check-in'],
   '2026-12-19': ['Bilhete Interlaken Ost → Grindelwald (véspera) · teleférico do First só na bilheteria, depois das webcams'],
   '2026-12-20': ['Bilhete Interlaken Ost → Zürich HB (véspera) · avulso zona 110'],
   '2026-12-21': ['Passe diário com as zonas até Kilchberg, comprado às 9h'],
   '2026-12-22': ['Bilhete Zürich HB → Engelberg (véspera) · teleférico do Titlis só na base · Ice Flyer à parte'],
-  '2026-12-23': ['Transfer ou tram 4 até a Zürich HB · jantar reservado perto da estação — o Nightjet já está comprado'],
+  '2026-12-23': ['Uber até a Zürich HB · jantar reservado perto da estação — o Nightjet já está comprado'],
   '2026-12-25': ['Ingressos do Zoo de Schönbrunn — o único do dia · nada de palácio por dentro'],
   '2026-12-26': ['Ingressos do Kunsthistorisches, comprados online · mesa no Figlmüller às 12h30 — o jantar é na arena'],
   '2026-12-27': ['Mesa no Stiegl-Keller, conferindo o horário de domingo · ingresso da Fortaleza só na bilheteria — as passagens da ÖBB já estão compradas'],
-  '2026-12-28': ['Transfers dos dois lados · confirmar a franquia de bagagem despachada — o voo VIE → ZAG já está comprado'],
-  '2026-12-31': ['Transfer CDG → Hotel du Cadran (o voo já está comprado)'],
-  '2027-01-02': ['Transfer hotel → ORLY às 15h10, para chegar às 16h00 · nada a comprar: o almoço nas Galeries Lafayette é em balcão, sem reserva'],
+  '2026-12-28': ['Uber dos dois lados, nada a comprar · confirmar a franquia de bagagem despachada — o voo VIE → ZAG já está comprado'],
+  '2026-12-31': ['Nada a comprar: Uber CDG → Hotel du Cadran — o voo já está comprado'],
+  '2027-01-02': ['Uber hotel → ORLY às 15h10, para chegar às 16h00 · nada a comprar: o almoço nas Galeries Lafayette é em balcão, sem reserva'],
 };
 
 /* Contato de uma parada da timeline. Quando a parada é uma refeição
@@ -232,21 +232,21 @@ function pendFor(id) {
    seguinte — o ônibus leva à estação, o trem é que leva ao destino do card —
    use { modo, ate } e o “até …” ao lado da pílula passa a usar `ate`. */
 const MODO_FIXO = {
-  '2026-12-11|Hotel Inn Rossio': 'transfer',
+  '2026-12-11|Hotel Inn Rossio': 'Uber',
   '2026-12-12|Hotel → Oceanário': 'metrô',
-  '2026-12-12|Uber/Bolt até o Castelo': 'transfer',
+  '2026-12-12|Uber/Bolt até o Castelo': 'Uber',
   '2026-12-13|Hotel → Cais do Sodré': 'metrô',
   '2026-12-13|Cais do Sodré → Alcântara-Mar': 'trem',
   '2026-12-13|Alcântara-Mar → Belém': 'trem',
   '2026-12-13|Belém → Chiado, 25–30 min': 'trem',
-  '2026-12-14|Transfer Welcome Pickups → hotel': { modo:'avião', ate:'Paris-Orly' },
+  '2026-12-14|Uber Orly → hotel': { modo:'avião', ate:'Paris-Orly' },
   // Parada sem deslocamento: o "a pé" padrão sugeriria uma caminhada que não
   // existe.
   '2026-12-15|Café da manhã no hotel': 'no hotel',
   '2027-01-02|Café da manhã no hotel': 'no hotel',
   '2026-12-14|Porte de Clignancourt → Anvers': 'metrô',
   '2026-12-14|Subida até a Basílica': { modo:'funicular', ate:'a Basílica' },
-  '2026-12-14|Uber ou Bolt até o hotel': 'transfer',
+  '2026-12-14|Uber ou Bolt até o hotel': 'Uber',
   '2026-12-15|Linha 4 até Châtelet': 'metrô',
   '2026-12-15|A baldeação em Châtelet-Les Halles': 'metrô',
   '2026-12-15|RER A até Chessy': 'trem',
@@ -260,9 +260,9 @@ const MODO_FIXO = {
   '2026-12-17|Alma-Marceau → Franklin D. Roosevelt': 'a pé',
   '2026-12-17|Champs-Élysées subindo até George V': { modo:'a pé', ate:'o Rond-Point des Champs-Élysées' },
   '2026-12-17|George V → Alma-Marceau': 'metrô',
-  '2026-12-17|Jantar com música ao vivo — Le Son de la Terre': { modo:'transfer', ate:'Le Son de la Terre' },
+  '2026-12-17|Jantar com música ao vivo — Le Son de la Terre': { modo:'Uber', ate:'Le Son de la Terre' },
   '2026-12-17|Volta ao hotel': { modo:'metrô', ate:'o hotel' },
-  '2026-12-18|Gare de Lyon — TGV Lyria para Basel SBB': 'transfer',
+  '2026-12-18|Gare de Lyon — TGV Lyria para Basel SBB': 'Uber',
   '2026-12-18|Basel': 'trem',
   '2026-12-18|Luzern-Interlaken Express': 'trem',
   '2026-12-18|Chegada em Interlaken Ost': { modo:'trem', ate:'Interlaken Ost' },
@@ -272,7 +272,7 @@ const MODO_FIXO = {
   '2026-12-19|Snow tubing na Bodmi Arena': { modo:'teleférico + ônibus', ate:'Bodmi Arena' },
   '2026-12-19|Volta a Interlaken': { modo:'ônibus', ate:'estação de Grindelwald' },
   '2026-12-20|Interlaken Ost → Zürich HB': { modo:'Uber ou ônibus', ate:'Interlaken Ost' },
-  '2026-12-20|Check-in': { modo:'transfer', ate:'hotel ibis budget Zurich City West' },
+  '2026-12-20|Check-in': { modo:'Uber', ate:'hotel ibis budget Zurich City West' },
   '2026-12-20|Caminhada do centro iluminado': 'tram',
   '2026-12-20|Retorno': { modo:'tram', ate:'o hotel' },
   '2026-12-21|Wienachtsdorf, Sechseläutenplatz': { modo:'tram 4', ate:'Opernhaus' },
@@ -285,10 +285,10 @@ const MODO_FIXO = {
   '2026-12-22|Trübsee, na descida': 'teleférico',
   '2026-12-22|Descida final': { modo:'teleférico', ate:'Engelberg' },
   '2026-12-22|Volta e jantar': { modo:'trem', ate:'Zurique' },
-  '2026-12-23|Guarda-volumes na Zürich HB': { modo:'tram 4', ate:'Bahnhofquai/HB' },
+  '2026-12-23|Guarda-volumes na Zürich HB': { modo:'Uber', ate:'a Zürich HB' },
   '2026-12-23|Christkindlimarkt, dentro da Zürich HB': { modo:'a pé', ate:'o saguão da estação' },
   '2026-12-23|Polybahn e a Polyterrasse': 'funicular',
-  '2026-12-24|Check-in + Mercado (ceia de Natal)': { modo:'transfer', ate:'o apartamento' },
+  '2026-12-24|Check-in + Mercado (ceia de Natal)': { modo:'Uber', ate:'o apartamento' },
   '2026-12-24|Check-in no apartamento': { modo:'a pé', ate:'o apartamento' },
   '2026-12-25|Zoo de Schönbrunn': { modo:'U1/U2 + U4', ate:'Hietzing, e o Hietzinger Tor' },
   '2026-12-25|Almoço no mercado, no pátio de honra': { modo:'a pé', ate:'o pátio de honra' },
@@ -305,9 +305,9 @@ const MODO_FIXO = {
   '2026-12-27|Wien Hbf → Salzburg Hbf': 'trem',
   '2026-12-27|Fortaleza Hohensalzburg': 'funicular',
   '2026-12-27|Retorno para Viena e jantar em casa': { modo:'a pé + trem + U1', ate:'Salzburg Hbf, Wien Hbf e o apartamento' },
-  '2026-12-28|Transfer ao aeroporto de Viena': { modo:'transfer', ate:'o aeroporto de Viena' },
+  '2026-12-28|Uber ao aeroporto de Viena': { modo:'Uber', ate:'o aeroporto de Viena' },
   '2026-12-28|Chegada em Zagreb': { modo:'avião', ate:'Zagreb' },
-  '2026-12-28|Três coisas para resolver no balcão': 'transfer',
+  '2026-12-28|Três coisas para resolver no balcão': 'Uber',
   '2026-12-29|Funicular de Zagreb': { modo:'funicular', ate:'a Cidade Baixa' },
   '2026-12-29|Parque Plitvice': 'transfer',
   '2026-12-29|Retorno a Zagreb': { modo:'transfer', ate:'Zagreb' },
@@ -315,7 +315,7 @@ const MODO_FIXO = {
   '2026-12-30|Parque Plitvice': 'transfer',
   '2026-12-30|Retorno a Zagreb': { modo:'transfer', ate:'Zagreb' },
   '2026-12-30|Malas prontas': { modo:'a pé', ate:'o hotel' },
-  '2026-12-31|Chegada ao hotel': { modo:'avião', ate:'Paris-CDG' },
+  '2026-12-31|Chegada ao hotel': { modo:'avião + Uber', ate:'Paris-CDG e o hotel' },
   '2027-01-01|Hotel → Charles de Gaulle-Étoile': { modo:'metrô', ate:'Charles de Gaulle-Étoile' },
   // A passagem subterrânea é o único acesso ao monumento; a perna entre a
   // estação e o pé do Arco é a pé, por baixo da praça.
@@ -326,7 +326,7 @@ const MODO_FIXO = {
   '2027-01-01|Volta ao hotel': { modo:'metrô', ate:'o hotel' },
   '2027-01-02|Almoço nas Galeries Lafayette': { modo:'metrô', ate:'Opéra' },
   '2027-01-02|Volta ao hotel pelas malas': { modo:'metrô', ate:'École Militaire' },
-  '2027-01-02|Saída para Orly': { modo:'transfer', ate:'Orly' },
+  '2027-01-02|Saída para Orly': { modo:'Uber', ate:'Orly' },
 };
 
 /* A decisão do Plitvice troca o conteúdo dos dias 29 e 30 (ver DAYS, acima).
@@ -404,7 +404,7 @@ function finance() {
       ] },
 
     { k:'hosp', titulo:'Hospedagem', tom:'#7a4577', kid:0.75,
-      itens:'7 bases, 22 diárias. A noite no Nightjet está em trens e transfers',
+      itens:'7 bases, 22 diárias. A noite no Nightjet está em trens e Uber',
       linhas:[
         { n:'Lisboa · Hotel Inn Rossio, 3 noites', fam:1919.72 },
         { n:'Paris ① · ibis budget Porte de Montmartre, 5 noites', fam:2213.95 },
@@ -417,8 +417,8 @@ function finance() {
         { n:'Paris ② · Hotel du Cadran, 2 noites', fam:5353.12 },
       ] },
 
-    { k:'trens', titulo:'Trens e transfers', tom:'#2f6b4f', kid:0.5,
-      itens:'Dez itens com preço fechado; sobram os bilhetes suíços avulsos e os transfers que faltam',
+    { k:'trens', titulo:'Trens e Uber', tom:'#2f6b4f', kid:0.5,
+      itens:'Seis itens com preço fechado; sobram os bilhetes suíços avulsos e os Uber',
       linhas:[
         { n:'TGV Lyria Paris → Basel', fam:1143.76 },
         { n:'Basel → Interlaken, via Luzern', fam:426 },
@@ -427,20 +427,18 @@ function finance() {
         // isso esta linha fica em `v` com kid:0, e não em `fam` — o por-adulto
         // aqui é o preço de um cartão, não uma fatia do total da família.
         { n:'Swiss Half Fare Card — 2 adultos, criança com o Family Card', v:1023.02, kid:0 },
-        { n:'Transfer aeroporto de Lisboa → hotel, 11/12', fam:87.30 },
-        { n:'Transfer hotel → aeroporto de Lisboa, 14/12', fam:87.30 },
-        { n:'Transfer aeroporto de Paris → hotel, 14/12', fam:270.15 },
-        { n:'Transfer hotel → Gare de Lyon, 18/12', fam:258.39 },
         { n:'Reserva de assento do Luzern–Interlaken Express', fam:251.31 },
         { n:'ÖBB Viena ⇄ Salzburgo, ida e volta', fam:1526.52 },
         { n:'Interlaken Ost → Zürich HB — CHF 37,50 por adulto', v:f(37.5), kid:0, est:true },
-        // Sobram 8 dos 12 trechos privados (os dois de Interlaken saem no
-        // ônibus da Guest Card); os outros 4 já estão fechados acima. Mantida
-        // a tarifa por trecho da pesquisa original, ~€ 11,70 por pessoa: os
-        // dois de Lisboa saíram bem abaixo dela (R$ 87,30 a família) e os dois
-        // de Paris bateram (R$ 258 a R$ 270), e o que falta é quase todo
-        // trecho de aeroporto, do tipo caro.
-        { n:'Transfers privados que faltam — 8 trechos, 2 veículos em cada, ~€ 93 por pessoa', v:e(93.33), kid:1, est:true },
+        // Desde 02/12/2026 todo trecho aeroporto/estação ⇄ hotel é de Uber,
+        // inclusive os quatro transfers que estavam pagos. São 12 trechos (os
+        // dois de Interlaken saem no ônibus da Guest Card), sempre 2 Uber XL.
+        // Estimativa por carro XL: Lisboa ~€ 22 cada trecho, Orly → Montmartre
+        // ~€ 65, Montmartre → Gare de Lyon ~€ 30, Zurique ~€ 32 cada trecho,
+        // Wien Hbf → apartamento ~€ 20, apartamento → VIE ~€ 45, Zagreb ~€ 25
+        // cada trecho, CDG → 7º ~€ 80 (Réveillon), 7º → Orly ~€ 60: ~€ 1.020
+        // para o grupo, ~€ 128 por pessoa.
+        { n:'Uber de aeroporto e estação — 12 trechos, 2 carros XL em cada, ~€ 128 por pessoa', v:e(128), kid:1, est:true },
       ] },
 
     { k:'passeios', titulo:'Passeios e ingressos', tom:'#b4552f', kid:0.5,
@@ -899,7 +897,7 @@ function viewChecklist() {
       <div style="font-family:var(--display);font-size:26px">Decidido</div>
       <ul style="margin:10px 0 0;padding-left:18px;font-size:17.5px;color:var(--body)">
         <li style="margin-bottom:4px">Plitvice em <strong>${PLITVICE === '29' ? '29/12' : '30/12'}</strong>. O dia 30 segue como reserva de clima, mas o roteiro e as compras já contam com o 29.</li>
-        <li>02/01 <strong>com um programa só</strong>: café da manhã no hotel, almoço nas Galeries Lafayette e transfer às 15h10 para Orly. Não há ingresso a comprar para o último dia.</li>
+        <li>02/01 <strong>com um programa só</strong>: café da manhã no hotel, almoço nas Galeries Lafayette e Uber às 15h10 para Orly. Não há ingresso a comprar para o último dia.</li>
       </ul>
     </div>
   </section>`;

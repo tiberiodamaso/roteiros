@@ -40,7 +40,7 @@ Horários locais de cada aeroporto.
 - GRU -> LIS • TAP • parte 10/12 (qui) 16h20 • chega 11/12 (sex) 05h15
   EMITIDO. Voo noturno: o roteiro começa no desembarque, já no dia 11.
 - LIS -> ORY • parte 14/12 (seg) 08h15 • chega 14/12 (seg) 11h45
-  EMITIDO, companhia a confirmar. Check-out 05h00, transfer 05h30.
+  EMITIDO, companhia a confirmar. Check-out 05h00, Uber 05h30.
 - VIE -> ZAG • parte 28/12 (seg) 09h40 • chega 28/12 (seg) 10h30
   EMITIDO, companhia a confirmar. Horário remarcado pela companhia (era
   09h30 -> 10h20). Conferir se a franquia de bagagem despachada entrou na
@@ -87,7 +87,6 @@ BLOCO 0 — JÁ RESOLVIDO, não mexer
 - Lindt Home of Chocolate, 21/12 — slot confirmado às 16h30
 - Ingressos do hóquei no gelo, 26/12 — VIC x FTC às 17h30, chegar às 16h45
 - Swiss Half Fare Card, 7 adultos, com o Swiss Family Card da criança
-- Transfers de Lisboa (11 e 14/12), de Paris (14/12) e até a Gare de Lyon (18/12)
 - Todas as hospedagens
 
 ---------------------------------------------------------------
@@ -137,30 +136,18 @@ BLOCO 2 — COMPRAR NAS PRÓXIMAS SEMANAS
     pessoa ainda no Brasil, e conferir que o nome está igual ao do passaporte.
     No app SBB Mobile, logado na conta da compra, as tarifas já saem pela
     metade.
-13. TRANSFER aeroporto -> hotel, LISBOA, 11/12 — CONTRATADO
-    Lisbon Airport Transfers. Pouso às 05h15; passar o número do voo.
-14. TRANSFER hotel -> aeroporto, LISBOA, 14/12 às 05h30 — CONTRATADO
-    Não estava na lista de vocês, que só previa a ida.
-15. TRANSFER aeroporto -> hotel, PARIS, 14/12 — CONTRATADO
-    Welcome Pickups.
-16. TRANSFER hotel -> Gare de Lyon, PARIS, 18/12 às 05h45 — CONTRATADO
-17. TRANSFER apartamento -> aeroporto de Viena, 28/12
-    Não estava na lista de vocês. Dois carros grandes. Não há tram até o
-    aeroporto de Viena: a alternativa seria S-Bahn S7 ou CAT desde Wien Mitte,
-    com baldeação e escadas. Com oito malas, o transfer ganha.
-18. TRANSFER aeroporto de Zagreb -> Hotel Garden, 28/12
-    Não estava na lista de vocês.
-19. TRANSFER CDG -> Hotel du Cadran, 31/12
-    Não estava na lista de vocês. É dia de Réveillon; não contem com táxi na
-    hora.
-20. TRANSFER Hotel du Cadran -> AEROPORTO DE ORLY, 02/01, saída às 15h10
-    Não estava na lista de vocês. Voo às 20h35 em ORLY.
+13 a 21. UBER EM TODO TRECHO AEROPORTO/ESTAÇÃO <-> HOTEL — NADA A COMPRAR
+    Decidido em 02/12/2026: os transfers privados saem do roteiro, inclusive
+    os quatro que estavam contratados (Lisboa 11 e 14/12, Orly -> hotel 14/12,
+    hotel -> Gare de Lyon 18/12). Os doze trechos são de Uber, sempre dois
+    carros XL para 8 pessoas e 8 malas: Lisboa (11 e 14/12), Paris (14 e
+    18/12), Zurique (20 e 23/12), Viena (24 e 28/12), Zagreb (28 e 31/12),
+    CDG -> hotel (31/12) e hotel -> ORLY (02/01, saída 15h10).
+    Antes de viajar: app Uber instalado e com cartão em dois celulares, um por
+    carro, e o Bolt de reserva. Nas saídas de madrugada (14, 18, 28 e 31/12),
+    se o app oferecer agendamento, agendem na véspera.
     ATENÇÃO: vocês CHEGAM no Charles de Gaulle em 31/12 e PARTEM de Orly em
-    02/01. São aeroportos diferentes; confiram na hora de contratar os dois.
-21. TRANSFER hotel -> ZÜRICH HB para o Nightjet, 23/12
-    Check-out às 11h; as malas ficam no guarda-volumes da estação até a noite.
-    Alternativa sem contratar nada: o tram 4 sai do Technopark, na porta do
-    hotel, direto à estação central. Mas são oito malas grandes.
+    02/01. Confiram o aeroporto digitado no destino.
 22. INTERLAKEN, hotel <-> estação, 18 e 20/12 — NADA A COMPRAR
     Uber existe em Interlaken, mas quem atende são táxis licenciados: é chamada
     de táxi com outro nome, e a oferta é fina numa cidade de 5 mil habitantes.
@@ -794,21 +781,21 @@ Três regras que dão problema se ignoradas
 - As máquinas às vezes recusam crédito. Levem alguns euros em dinheiro na
   primeira compra.
 
-Transfer do aeroporto — o que alinhar antes
-- Passem o número do voo, para eles rastrearem o pouso
-- Confirmem 8 pessoas + 8 malas grandes e o tamanho do veículo
-- Perguntem quanto tempo de espera gratuita está incluído e o que acontece
-  se passar disso
-- Peçam o WhatsApp do motorista
+Uber do aeroporto — o que alinhar antes
+- Dois carros XL para 8 pessoas e 8 malas grandes, pedidos só depois de pegar
+  as malas
+- Em Portugal esses carros se chamam TVDE; o ponto de embarque deles no
+  terminal é sinalizado
+- O app precisa estar instalado e com cartão em dois celulares, um por carro
 
 
 ---------------------------------------------------------------
 11/12 (SEXTA) — Chegada + Baixa e Chiado
 ---------------------------------------------------------------
 
-05h15 — Chegada em Lisboa. Transfer privado até o hotel.
+05h15 — Chegada em Lisboa. Dois Uber XL até o hotel, 20 a 30 min.
 
-07h30 — Hotel Inn Rossio (chegada estimada; imigração, bagagem e transfer
+07h30 — Hotel Inn Rossio (chegada estimada; imigração, bagagem e Uber
 somam cerca de duas horas depois do pouso)
 - Deixar as malas (check-in às 14h)
 - Café da manhã com calma
@@ -996,7 +983,7 @@ Plano B
 14/12 (SEGUNDA) — Lisboa -> Paris
 ---------------------------------------------------------------
 
-- 04h30 Acordar • 05h00 Check-out • 05h30 Transfer • 08h15 Voo • 11h45 Paris
+- 04h30 Acordar • 05h00 Check-out • 05h30 Uber • 08h15 Voo • 11h45 Paris
 - Confirmar na véspera se a recepção do hotel funciona 24h
 - Café da manhã no aeroporto, já nas salas de embarque
 
@@ -1048,7 +1035,7 @@ ANTES DE EMBARCAR EM LISBOA
   duplo na catraca
 
 11h45 — Chegada em Paris (Orly)
-12h30 — Transfer Welcome Pickups -> hotel
+12h30 — Uber Orly -> hotel (dois Uber XL, cerca de 25 km, 40 a 50 min)
 13h30 — Check-in: Ibis Budget Paris Porte de Montmartre
 - Check-in liberado desde o meio-dia. Subam as malas e saiam leves.
 
@@ -1605,7 +1592,8 @@ REGRA DOS TELEFÉRICOS — VALE PARA FIRST E TITLIS
 
 MANHÃ EM PARIS
 - 05h15 Acordar. Malas fechadas na véspera.
-- 05h45 Transfer privado -> Gare de Lyon, 40 min
+- 05h45 Dois Uber XL -> Gare de Lyon, 20 a 25 min a essa hora.
+  Se o app oferecer agendamento, agendem na véspera.
 - 06h30 Café da manhã na estação. Comprem sanduíches e água para o trem.
 - A plataforma dos TGV internacionais só aparece no painel uns 20 min antes.
   Com 8 pessoas e malas, não dá para correr.
@@ -2367,6 +2355,8 @@ circular leve.
 - Im Viadukt fica a minutos do hotel e é um bom passeio de manhã
 
 11h00 — Check-out
+- Dois Uber XL do hotel até a Zürich HB, cerca de 10 minutos, com
+  desembarque na Bahnhofplatz.
 
 11h30 — Zürich Hauptbahnhof: resolver a bagagem
 - Os armários automáticos da estação podem não comportar 8 malas grandes.
@@ -2487,7 +2477,7 @@ Apartamento: Vienna Stay Apartments Tabor 1020
 
 08h00 — Chegada em Viena
 - Wien Hauptbahnhof, chegada do Nightjet às 08h00
-- Transfer para o apartamento (Uber XL, 3 km, 10 a 15 min)
+- Dois Uber XL até o apartamento, 3 km, 10 a 15 min
 
 11h00 às 15h00
 - Deixar malas no apartamento
@@ -2771,19 +2761,18 @@ O QUE AINDA CONFERIR NESTA RESERVA
 LOGÍSTICA DO DIA
 - Manhã: café no apartamento com o que sobrou das compras, malas fechadas na
   véspera
-- 07h00 — Transfer do apartamento ao aeroporto de Viena.
+- 07h00 — Uber do apartamento ao aeroporto de Viena.
   O apartamento fica no bairro 1020, e o aeroporto de Viena fica a cerca de
-  20 km. Reservem dois carros grandes com antecedência; não tentem resolver na
-  hora com oito pessoas e oito malas.
+  20 km. Dois Uber XL, pedidos às 6h45; se o app oferecer agendamento,
+  agendem na véspera.
   Alternativa de transporte público: trem S-Bahn ou railjet do Wien Hauptbahnhof
   ao aeroporto. Só compensa se o grupo estiver disposto a arrastar as malas até
   a estação.
 - Saindo às 7h, vocês chegam ao aeroporto por volta das 7h30, duas horas antes
   da partida. Voo europeu de baixa distância pede menos, mas despachar oito
   malas num balcão único leva tempo.
-- Chegada em Zagreb: reservem o transfer até o Hotel Garden antes de viajar.
-  O aeroporto fica a cerca de 20 km do centro. Há ônibus de
-  ligação até a rodoviária, mas com oito malas dois carros resolvem melhor.
+- Chegada em Zagreb: dois Uber XL até o Hotel Garden. O Bolt também opera
+  em Zagreb e fica de reserva. O aeroporto fica a cerca de 20 km do centro.
 - 15h00 — Check-in no Hotel Garden, Vodnikova 13
 
 O HOTEL GARDEN E POR QUE A LOCALIZAÇÃO DELE RESOLVE ZAGREB
@@ -3115,9 +3104,10 @@ O VOO
 - Confirmem os horários para a data exata: as grades de fim de ano mudam
 
 DO AEROPORTO AO HOTEL
-- Reservem transfer privado com antecedência, 2 vans para 8 pessoas e bagagem
+- Dois Uber XL para 8 pessoas e bagagem
 - CDG -> Hotel du Cadran (7º arrondissement): 45 min a 1h fora de pico
-- Não contem com táxi na hora. É 31 de dezembro.
+- É 31 de dezembro: contem com tarifa dinâmica e alguma espera no ponto de
+  embarque de apps.
 
 
 ===============================================================
@@ -3449,14 +3439,14 @@ Não há museu nem ingresso. O dia é café da manhã no hotel, o almoço nas
 GALERIES LAFAYETTE e a saída para Orly.
 A RUE CLER SAIU DO ÚLTIMO DIA. As compras de despedida — queijo, chocolate,
 vinho — passaram para o andar Gourmet das Galeries, no mesmo almoço.
-O QUE MANDA NO DIA É A VOLTA, NÃO A IDA: o transfer sai às 15h10 para vocês
+O QUE MANDA NO DIA É A VOLTA, NÃO A IDA: o Uber sai às 15h10 para vocês
 estarem em Orly às 16h00, e a margem inteira está entre o fim do almoço e esse
 horário. Museu não entra; a loja
 entra porque é almoço e fica a uma linha de metrô direta.
 
 ATENÇÃO — SÃO DOIS AEROPORTOS DIFERENTES NESTA PERNA
 Vocês chegam a Paris em 31/12 no CHARLES DE GAULLE e partem em 02/01 de ORLY.
-Ao contratar os dois transfers, confiram o aeroporto de cada um. É o erro mais
+Ao pedir o Uber, confiram o aeroporto digitado no destino. É o erro mais
 fácil de cometer, e sai caro no dia.
 
 O RELÓGIO DO DIA
@@ -3467,8 +3457,7 @@ O RELÓGIO DO DIA
   malas para despachar num balcão só. É a folga que vocês escolheram ter.
 
 COMO IR ATÉ ORLY
-- RECOMENDADO: transfer privado, dois carros grandes, reservado com
-  antecedência. Com oito malas grandes no fim de uma viagem de três semanas,
+- RECOMENDADO: dois Uber XL, pedidos às 15h00, com destino Orly. Com oito malas grandes no fim de uma viagem de três semanas,
   não há alternativa razoável.
 - Alternativa de transporte público, se quiserem economizar: do hotel são 2 a 3
   minutos a pé até École Militaire.
@@ -3523,7 +3512,7 @@ O DIA, HORA A HORA
 
 13h45 — Volta ao hotel pelas malas
 - Linha 8, direção Balard, o caminho da ida ao contrário. Chegada ~14h15
-- Sobram quase 55 min no hotel antes do transfer. É a folga que paga um atraso
+- Sobram quase 55 min no hotel antes do Uber. É a folga que paga um atraso
   de metrô sem virar problema
 
 15h10 — Saída para Orly
