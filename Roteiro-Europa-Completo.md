@@ -287,7 +287,8 @@ COMPRAR: NAVIGO SEMAINE, zonas 1 a 5
 - Cobre metrô, RER, ônibus, tram, funicular de Montmartre, Disney e aeroportos
 - Vale de segunda a domingo. Vocês chegam numa segunda, então o passe cobre a
   estadia inteira.
-APP: Île-de-France Mobilités (ou cartão físico Navigo Découverte com foto 3x4)
+COMPRA: no guichê, cartão físico Navigo Découverte (5 EUR) com foto 2,5x3 cm.
+O app Île-de-France Mobilités não vende o passe sem número de celular francês.
 CARTÃO TURÍSTICO: Paris Pass e similares não compensam. Vocês fazem poucas
 entradas pagas fora da Torre Eiffel e da Disney.
 CUSTO POR PESSOA: 32,40 EUR
@@ -994,28 +995,17 @@ Hotel: Ibis Budget Paris Porte de Montmartre
 ===============================================================
 
 NAVIGO SEMAINE
-- Navigo Découverte (cartão físico + foto 3x4) ou app "Île-de-France Mobilités"
+- Navigo Découverte (cartão físico de 5 EUR + foto 2,5x3 cm), comprado no guichê.
+  O app não vende sem número de celular francês
 - 32,40 EUR por pessoa. Total do grupo: 259 EUR
 - Zonas 1 a 5: metrô, RER, ônibus, tram, funicular de Montmartre, Disney,
   aeroportos
 - Vale de segunda a domingo, não 7 dias a partir da compra. Vocês chegam numa
   segunda: comprem no dia 14 e ele cobre até domingo 20.
 
-Se for usar no celular
-- Cada pessoa precisa do seu próprio passe, não é transferível
-- Só o caso pai + filha exige o passe duplo:
-  1. No app, aba "Tickets" -> "On my iPhone" -> compre o primeiro passe com
-     sua foto e nome
-  2. Volte ao menu e procure "Need a new virtual card to travel with others?"
-  3. Gere o segundo cartão e compre o passe da sua filha, com a selfie dela
-  4. Os dois ficam como abas separadas na Apple Wallet
-- Na catraca, "bip duplo": duplo clique no botão lateral -> selecione o cartão
-  da filha -> aproxime do sensor roxo -> ela passa -> troque para o seu cartão
-  -> aproxime de novo -> você passa
-- Desative o Express Mode nas configurações da Wallet, para os dois passes.
-  Se ficar ativo, o celular escolhe sempre o mesmo cartão sozinho.
-- Se um fiscal parar o grupo: duplo clique e mostre os dois passes com as
-  respectivas fotos na tela
+Cartão físico
+- Cada pessoa precisa do seu próprio cartão, a criança também. O passe é
+  pessoal e o cartão não passa duas vezes seguidas na catraca.
 
 Regra de validação
 - Metrô: validar só na entrada
@@ -1027,12 +1017,8 @@ Regra de validação
 ---------------------------------------------------------------
 
 ANTES DE EMBARCAR EM LISBOA
-- As passagens de metrô de Paris já vêm compradas. O Navigo Semaine sai no app
-  "Île-de-France Mobilités", instalado no celular de cada um
-- Não há guichê nem máquina no roteiro: quem desembarcar sem o app não passa
-  na catraca das 15h45
-- Ver "Se for usar no celular", acima: o passe duplo do pai + filha e o bip
-  duplo na catraca
+- Levem uma foto de rosto 2,5x3 cm por pessoa: o Navigo Semaine é comprado em
+  14/12 no guichê de Porte de Clignancourt, no cartão Navigo Découverte
 
 11h45 — Chegada em Paris (Orly)
 12h30 — Uber Orly -> hotel (dois Uber XL, cerca de 25 km, 40 a 50 min)
@@ -1066,11 +1052,9 @@ ANTES DE EMBARCAR EM LISBOA
   oito sentam
 
 15h45 — Porte de Clignancourt -> Anvers
-- Primeira catraca da viagem. O Navigo Semaine já está comprado no app
-  Île-de-France Mobilités, no celular de cada um. Cada pessoa aproxima o seu:
-  o passe é pessoal e não passa duas vezes
-- A criança vai num segundo cartão virtual no celular do pai — bip duplo, o
-  cartão dela primeiro e o seu depois
+- Antes da catraca, o guichê: Navigo Découverte (5 EUR) com o Navigo Semaine
+  (32,40 EUR) para cada um dos oito. Com oito pessoas, contem 20 minutos
+- O cartão é pessoal e não passa duas vezes seguidas
 - Linha 4, direção Bagneux-Lucie Aubrac, até Barbès-Rochechouart (4 estações)
 - Baldeação para a linha 2, direção Nation, uma estação até Anvers
 - ATENÇÃO: a linha 4 NÃO passa em Anvers, que é estação da linha 2. Sem a
