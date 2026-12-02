@@ -143,19 +143,27 @@ const state = {
   openDays: {},
   openFin: {},
   done: {},
+  // Cards do Diário marcados como "Feito?", por chave data|título do card.
+  // Fica separado de `done` para que nenhuma chave daqui cruze com os ids do
+  // checklist e das reservas.
+  feito: {},
 };
 
 function load() {
   try {
     const raw = localStorage.getItem(STORE);
-    if (raw) state.done = JSON.parse(raw).done || {};
+    if (raw) {
+      const salvo = JSON.parse(raw);
+      state.done = salvo.done || {};
+      state.feito = salvo.feito || {};
+    }
   } catch (e) { /* modo privado, cota cheia: segue sem persistência */ }
 }
 
 function save() {
   try {
     localStorage.setItem(STORE, JSON.stringify({
-      done: state.done, plitvice: PLITVICE, reveillon: REVEILLON, ultimo: ULTIMO,
+      done: state.done, feito: state.feito, plitvice: PLITVICE, reveillon: REVEILLON, ultimo: ULTIMO,
     }));
   } catch (e) { /* idem */ }
 }
@@ -364,6 +372,25 @@ function progresso() {
     if (b.k === 'b0' || state.done[i.id]) feitos++;
   }));
   return { total, feitos, pct: Math.round((feitos / total) * 100) };
+}
+
+/* Progresso da viagem: cada card do Diário marcado como "Feito?". Card de
+   aviso não é parada, então não tem caixa nem entra na conta. A chave é
+   data|título, como em LUGARES: renomear um card desmarca o que já estava
+   marcado nele. */
+const chaveCard = (d, b) => d.id + '|' + b.h;
+const cardsDoDia = d => (d.blocks || []).filter(b => !b.aviso);
+
+function progressoViagem() {
+  let total = 0, feitos = 0;
+  const dias = DAYS.map(d => {
+    const cards = cardsDoDia(d);
+    const f = cards.filter(b => state.feito[chaveCard(d, b)]).length;
+    total += cards.length;
+    feitos += f;
+    return { d, total: cards.length, feitos: f };
+  });
+  return { total, feitos, pct: total ? Math.round((feitos / total) * 100) : 0, dias };
 }
 
 /* Estimativa de custo por grupo de gasto.
@@ -785,6 +812,14 @@ function viewDiario() {
     }).join('');
 
   const col = colOf(sel.city);
+  const feitoHtml = (k, nome) => {
+    const on = !!state.feito[k];
+    return `<button type="button" class="feito${on ? ' is-on' : ''}" data-feito="${esc(k)}"
+        aria-pressed="${on}" aria-label="Feito: ${esc(nome)}" data-print-hide>
+      <span>Feito?</span><span class="clbox${on ? ' is-on' : ''}" aria-hidden="true">${on ? '✓' : ''}</span>
+    </button>`;
+  };
+  const prog = progressoViagem().dias.find(x => x.d.id === sel.id);
   const stops = (sel.blocks || []).map((b, i) => {
     const nx = sel.blocks[i + 1];
     const slotId = 'ill-' + sel.id + '-' + i;
@@ -794,7 +829,10 @@ function viewDiario() {
     const parada = `<div class="tlstop${semFoto ? ' tlstop--sem-foto' : ''}${b.aviso ? ' tlstop--aviso' : ''}" style="--col:${col}">
       ${photo(slotId, b.h, 'photo--sm')}
       <div class="tlstop__card">
-        <div class="tlstop__t">${esc(b.t)}</div>
+        <div class="tlstop__top">
+          <div class="tlstop__t">${esc(b.t)}</div>
+          ${b.aviso ? '' : feitoHtml(chaveCard(sel, b), b.h)}
+        </div>
         <div class="tlstop__h">${esc(b.h)}</div>
         <ul>${li(b.l)}</ul>
         ${linksHtml(contatoDaParada(sel.id, b.h))}
@@ -837,6 +875,7 @@ function viewDiario() {
     <div style="margin-top:26px">
       ${selHeadHtml(sel)}
       ${sel.nota ? `<div class="sel__nota">${esc(sel.nota)}</div>` : ''}
+      ${prog && prog.total ? `<div class="sel__feitos mono muted" data-print-hide>${prog.feitos} de ${prog.total} cards feitos neste dia · <button type="button" class="lnkbtn" data-go="progresso">ver o progresso da viagem</button></div>` : ''}
       <div style="margin-top:24px">${stops}</div>
       ${pend.length ? `<div class="pend">
         <div class="eyebrow eyebrow--gold" style="font-size:15px">comprar ou reservar para este dia</div>
@@ -1195,6 +1234,39 @@ function viewCompleto() {
   </section>`;
 }
 
+/* — 09 · Progresso — */
+
+function viewProgresso() {
+  const { total, feitos, pct, dias } = progressoViagem();
+
+  const linhas = dias.filter(x => x.total).map(({ d, total: t, feitos: f }) => {
+    const p = Math.round((f / t) * 100);
+    return `<button type="button" class="progdia${f === t ? ' is-done' : ''}" style="--col:${colOf(d.city)}" data-day="${esc(d.id)}">
+      <span class="progdia__q">
+        <span class="progdia__d">${esc(d.label)} · ${esc(d.wd)}</span>
+        <span class="progdia__c">${esc(cityOf(d.city).n || '')}</span>
+      </span>
+      <span class="progdia__t">${esc(d.title)}</span>
+      <span class="progdia__n">${f} / ${t}</span>
+      <span class="bar bar--slim progdia__bar"><i style="width:${p}%"></i></span>
+    </button>`;
+  }).join('');
+
+  return `<section class="rise">
+    <h1>Progresso</h1>
+    <div class="sub">Cada card marcado como “Feito?” no Diário entra na conta. A marcação fica salva neste navegador.</div>
+    <div class="progress">
+      <div class="progress__top">
+        <div class="eyebrow eyebrow--gold" style="font-size:15px">progresso da viagem</div>
+        <div class="progress__pct">${pct}%</div>
+      </div>
+      <div class="bar bar--dark"><i style="width:${pct}%"></i></div>
+      <div class="progress__foot">${feitos} de ${total} cards feitos · ${dias.filter(x => x.total && x.feitos === x.total).length} de ${dias.filter(x => x.total).length} dias completos</div>
+    </div>
+    <div class="progdias">${linhas}</div>
+  </section>`;
+}
+
 /* — busca — */
 
 function renderResults() {
@@ -1236,6 +1308,7 @@ const TELAS = {
   financeiro: viewFinanceiro,
   pratico: viewPratico,
   completo: viewCompleto,
+  progresso: viewProgresso,
 };
 
 const elView = $('#view');
@@ -1331,6 +1404,16 @@ document.addEventListener('click', ev => {
   if ((el = alvo('[data-toggle]'))) {
     const id = el.dataset.toggle;
     state.openDays[id] = !state.openDays[id];
+    const y = window.scrollY;
+    render();
+    window.scrollTo(0, y);
+    return;
+  }
+
+  if ((el = alvo('[data-feito]'))) {
+    const k = el.dataset.feito;
+    if (state.feito[k]) delete state.feito[k]; else state.feito[k] = true;
+    save();
     const y = window.scrollY;
     render();
     window.scrollTo(0, y);
