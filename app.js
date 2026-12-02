@@ -192,6 +192,7 @@ const dayOf = id => DAYS.find(d => d.id === id);
 const PENDENCIAS = {
   '2026-12-11': ['Cartões Viva Viagem com Zapping, na máquina do Rossio — do aeroporto ao hotel é Uber, nada a comprar', 'Almoço na Casa do Alentejo e jantar no Trama — reservados'],
   '2026-12-12': ['Ingresso do Castelo de São Jorge, comprado online na véspera — o do Oceanário já está comprado'],
+  '2026-12-14': ['Navigo Semaine no guichê de Porte de Clignancourt, antes do metrô das 15h45 · uma foto de rosto 2,5×3 cm por pessoa'],
   '2026-12-15': ['Reserva de mesa no app da Disneyland Paris'],
   '2026-12-17': ['Le Son de la Terre 18h50 — a Torre Eiffel (10h30, até o topo) e o cruzeiro do Sena já estão comprados'],
   '2026-12-18': ['Nada a comprar: o TGV, o bilhete Basel → Interlaken, e a reserva de assento do panorâmico já estão resolvidos; até a Gare de Lyon é Uber às 05h45', 'Pedir a Interlaken Guest Card no check-in'],
@@ -479,7 +480,7 @@ function finance() {
       itens:'Nada disso está na planilha: os valores vêm das tarifas levantadas para cada cidade',
       linhas:[
         { n:'Lisboa · Viva Viagem com Zapping, um cartão por pessoa', v:e(10.5), kid:1, est:true },
-        { n:'Paris ① · Navigo Semaine, zonas 1 a 5', v:e(32.4), kid:1, est:true },
+        { n:'Paris ① · Navigo Semaine, zonas 1 a 5, e o cartão Navigo Découverte', v:e(37.4), kid:1, est:true },
         { n:'Interlaken · Guest Card, já paga na diária', v:0, kid:0 },
         { n:'Zurique · ZVV, zona 110 e as zonas até Kilchberg', v:f(28), kid:0.5, est:true },
         { n:'Viena · avulsos no app e o diário de 24h no dia do hóquei, 8 viagens — criança não paga', v:e(21.7), kid:0, est:true },
