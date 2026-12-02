@@ -37,8 +37,16 @@ Não há etapa de build: os arquivos são servidos como estão.
 | `app.js` | Estado, rotas (`#/tela/parametro`), telas e interações |
 | `roteiro-data.js` | **Todo o conteúdo do roteiro** — é aqui que se edita a viagem |
 | `fotos/` | Imagens usadas nos cards |
+| `sw.js` | Guarda o site no celular para abrir sem internet |
 
-Para trocar ou acrescentar uma foto: coloque o arquivo em `fotos/` e
-adicione a chave correspondente no mapa `PHOTOS`, no topo de `app.js`.
+Para trocar ou acrescentar uma foto: coloque o arquivo em `fotos/`,
+adicione a chave correspondente no mapa `PHOTOS`, no topo de `app.js`, e
+inclua o arquivo na lista `FOTOS` de `sw.js`.
+
+### Offline
+
+Basta abrir o site uma vez com internet: o `sw.js` guarda páginas, fotos e
+fontes no aparelho. Depois disso ele abre sem sinal. Com internet, cada
+abertura já traz a versão mais nova publicada.
 
 `Roteiro-Europa-Completo.md` é o documento de origem, mantido como referência.

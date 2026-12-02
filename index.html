@@ -83,6 +83,15 @@
     }, 2500);
   })();
 </script>
+<script>
+  // Guarda o site no celular para abrir sem internet (ver sw.js). Fora de um
+  // servidor http não há service worker, e o watchdog acima já explica isso.
+  if ('serviceWorker' in navigator && location.protocol !== 'file:') {
+    window.addEventListener('load', function () {
+      navigator.serviceWorker.register('sw.js').catch(function () {});
+    });
+  }
+</script>
 <script type="module" src="app.js"></script>
 
 </body>
