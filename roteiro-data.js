@@ -453,11 +453,8 @@ export const CHECKLIST = [
     { id:'v6', mapa:'Engelberg, Suíça', t:'Bilhete Zürich HB → Engelberg, ida e volta, 22/12' },
     { id:'v7', t:'Bilhetes urbanos de Zurique, Viena e Zagreb', n:'No dia, conforme a seção de transporte.' },
     { id:'v8', mapa:'The Guesthouse by The Hey Hotel, Höheweg 7, 3800 Interlaken', t:'Interlaken Guest Card', n:'Não se compra nem se reserva: é o cartão que o hotel entrega no check-in a quem dorme em Interlaken, já pago dentro da taxa de turismo da diária. Peçam no balcão em 18/12, uma por pessoa, a criança também. Dá transporte público local grátis na região e descontos que mudam por temporada; não cobre trem para Grindelwald nem teleféricos. Preencham nome e datas na hora — cartão em branco pode dar multa.' },
-  ]},
-  { k:'b4', titulo:'Três divergências', sub:'Estavam na lista de vocês e saem dela', tom:'#9e2c46', atencao:true, items:[
-    { id:'d1', t:'LISBOA CARD: não comprem', n:'Não se paga neste roteiro. As duas entradas pagas não são cobertas integralmente e o transporte sai mais barato no Zapping.' },
-    { id:'d2', mapa:'Grindelwald-First', t:'Teleférico do First, Grindelwald: não comprem antecipado', n:'Comprem na bilheteria em 19/12, depois das webcams. Se o topo estiver fechado, o dinheiro está perdido. Apresentem o Half Fare para os 50%.' },
-    { id:'d3', mapa:'Monte Titlis, Engelberg', t:'Monte Titlis: não comprem antecipado', n:'Mesma regra, na base em Engelberg, dia 22/12. O Ice Flyer é bilhete separado (~CHF 12) e não tem desconto do Half Fare.' },
+    { id:'d2', mapa:'Grindelwald-First', t:'Teleférico do First, Grindelwald, 19/12 — na bilheteria', n:'Comprem na bilheteria em 19/12, depois das webcams. Se o topo estiver fechado, o dinheiro está perdido. Apresentem o Half Fare para os 50%.' },
+    { id:'d3', mapa:'Monte Titlis, Engelberg', t:'Monte Titlis, 22/12 — na bilheteria da base', n:'Comprem na base em Engelberg, no dia, depois de conferir as webcams. Se o topo estiver fechado, o dinheiro está perdido. O Ice Flyer é bilhete separado (~CHF 12) e não tem desconto do Half Fare.' },
   ]},
 ];
 
