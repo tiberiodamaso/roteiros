@@ -446,7 +446,6 @@ export const CHECKLIST = [
   { k:'b1', titulo:'Comprar já', sub:'Estes esgotam ou encarecem sozinhos', tom:'#b4552f', items:[
   ]},
   { k:'b2', titulo:'Próximas semanas', sub:'Sem pressa, mas não deixem para depois', tom:'#a2761c', items:[
-    { id:'u1', t:'App Uber instalado em dois celulares, com cartão cadastrado', n:'Todo trecho entre aeroporto ou estação e hotel é de Uber: doze trechos, sempre dois carros XL para oito pessoas e oito malas. Por isso o app precisa estar pronto em dois celulares, um por carro, antes de embarcar. Deixem o Bolt instalado também, de reserva — ele opera em Lisboa, Paris, Viena e Zagreb.' },
     { id:'p10', t:'Navigo Semaine, Paris — comprar ANTES de viajar, pelo app', n:'32,40 € por pessoa, no Île-de-France Mobilités. O app precisa estar instalado no celular de cada um, com o passe já comprado: é um passe por celular, pessoal e não transferível. A criança vai num segundo cartão virtual no celular do pai — no app, “Need a new virtual card to travel with others?”. Desativem o Express Mode na Wallet dos dois, senão o celular escolhe sozinho sempre o mesmo. A primeira catraca é dia 14, às 15h45, em Porte de Clignancourt.', url:'https://www.iledefrance-mobilites.fr/' },
     { id:'p11', t:'App WienMobil instalado e cartão cadastrado, Viena', n:'Bilhetes avulsos a €3,00, comprados na hora — não o passe de 7 dias, que só compensaria a partir de 9 viagens. Deixem o app pronto antes de viajar; a criança provavelmente não paga nada.' },
   ]},
@@ -458,7 +457,6 @@ export const CHECKLIST = [
     { id:'v6', mapa:'Engelberg, Suíça', t:'Bilhete Zürich HB → Engelberg, ida e volta, 22/12' },
     { id:'v7', t:'Bilhetes urbanos de Zurique, Viena e Zagreb', n:'No dia, conforme a seção de transporte.' },
     { id:'v8', mapa:'The Guesthouse by The Hey Hotel, Höheweg 7, 3800 Interlaken', t:'Interlaken Guest Card', n:'Não se compra nem se reserva: é o cartão que o hotel entrega no check-in a quem dorme em Interlaken, já pago dentro da taxa de turismo da diária. Peçam no balcão em 18/12, uma por pessoa, a criança também. Dá transporte público local grátis na região e descontos que mudam por temporada; não cobre trem para Grindelwald nem teleféricos. Preencham nome e datas na hora — cartão em branco pode dar multa.' },
-    { id:'v9', t:'Interlaken: hotel ⇄ estação, 18 e 20/12 — nada a comprar', n:'Uber existe em Interlaken, mas quem atende são táxis licenciados: é chamada de táxi com outro nome, e a oferta é fina numa cidade de 5 mil habitantes. Bolt não opera lá e não há tram. O ônibus local é GRÁTIS com a Guest Card e resolve os dois trechos; táxi só se a bagagem apertar. Deixem o número de um táxi salvo antes.' },
   ]},
   { k:'b4', titulo:'Três divergências', sub:'Estavam na lista de vocês e saem dela', tom:'#9e2c46', atencao:true, items:[
     { id:'d1', t:'LISBOA CARD: não comprem', n:'Não se paga neste roteiro. As duas entradas pagas não são cobertas integralmente e o transporte sai mais barato no Zapping.' },
