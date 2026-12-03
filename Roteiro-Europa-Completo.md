@@ -178,8 +178,9 @@ Com oito pessoas, todas são obrigatórias. Detalhes e telefones na seção
 27. 11/12 jantar — Trama Pasta Fresca
 28. 12/12 almoço — Nova Cervejaria, +351 21 894 2169
 29. 12/12 jantar — A Licorista, +351 21 343 1415
-30. 13/12 almoço — Adega de Belém, +351 21 363 9167, ou O Pedrouços
-31. 13/12 jantar — Cervejaria Trindade, salão dos azulejos
+30. 13/12 fim do dia — Ponto Final, 16h, no Cais do Ginjal (Almada) — já reservado
+31. 13/12 petiscos em Belém, 11h45 — Adega de Belém ou Taberna dos Ferreiros,
+    um só
 32. 14/12 jantar — La Villa des Abbesses, 19h00
 33. 18/12 jantar — Hopplá Bistro, WhatsApp +41 79 616 86 95
 34. 19/12 jantar — Fondue Villa & Garden, +41 77 232 11 71
@@ -586,18 +587,17 @@ LISBOA
   Custo-benefício: alto. Porções generosas para dividir.
   RESERVA: OBRIGATÓRIA, e aproveitem a ligação para confirmar se servem jantar
   ao sábado, porque as fontes divergem.
-- 13/12 almoço — ADEGA DE BELÉM ou O PEDROUÇOS
-  Custo-benefício: a Adega é a mais equilibrada; O Pedrouços é peixe fresco e
-  sai mais caro.
-  RESERVA: OBRIGATÓRIA nos dois. Domingo em Belém é o pior dia para tentar sem.
-- 13/12 jantar — CERVEJARIA TRINDADE
-  AVISO DE CUSTO: este é o jantar mais caro de Lisboa no roteiro. A casa é
-  linda e histórica, os salões de azulejo valem a visita, mas o preço está
-  acima da média do Chiado e o público é majoritariamente turista.
-  Se o critério for estritamente custo-benefício, ele é o candidato natural a
-  ser trocado. Se quiserem manter pelo cenário, controlem a conta assim:
-  evitem marisco a peso, peçam pratos para dividir e água da torneira.
-  RESERVA: OBRIGATÓRIA, e peçam explicitamente um dos salões dos azulejos.
+- 13/12 petiscos em Belém — ADEGA DE BELÉM ou TABERNA DOS FERREIROS
+  Um dos dois só, às 11h45, e os Pastéis de Belém de sobremesa. Não é
+  refeição: a reserva no Ponto Final é às 16h.
+  Adega de Belém — R. de Belém 40: pastel de bacalhau, chouriço assado,
+  camarão ao alho, queijos.
+  Taberna dos Ferreiros — Travessa dos Ferreiros a Belém 5: polvo, frutos do
+  mar, sardinhas. Mais informal.
+- 13/12 fim do dia — PONTO FINAL
+  Cais do Ginjal, Almada, na margem sul do Tejo. Barco do Cais do Sodré até
+  Cacilhas e 10 a 15 minutos a pé pelo cais.
+  RESERVA: feita, para as 16h, para 8.
 
 PARIS 1
 - 14/12 almoço — LA RECYCLERIE
@@ -772,8 +772,9 @@ CARTÃO ZAPPING — RESOLVER NO DIA 1
 - Comprar 8 cartões Viva Viagem, 0,50 EUR cada, um por pessoa
 - Escolher a opção "Zapping" (saldo, não bilhete de viagem)
 - Carregar 10 EUR por pessoa — cobre os três dias com folga
-- Serve para metrô, ônibus Carris, elétricos, elevadores e trens da CP
-  (Belém, Cascais, Sintra). Um saldo só para tudo.
+- Serve para metrô, ônibus Carris, elétricos, elevadores, trens da CP
+  (Belém, Cascais, Sintra) e o barco Cais do Sodré <-> Cacilhas. Um saldo só
+  para tudo.
 
 Três regras que dão problema se ignoradas
 - Um cartão não pode ser dividido. Cada pessoa passa o seu.
@@ -909,75 +910,68 @@ Plano B
 
 
 ---------------------------------------------------------------
-13/12 (DOMINGO) — Belém de trem
+13/12 (DOMINGO) — Belém + barco a Cacilhas
 ---------------------------------------------------------------
 
-08h45 — Hotel -> Cais do Sodré
-- A pé: 12 minutos descendo pela Baixa, tudo plano
-- Ou metrô: Rossio, Linha Verde sentido Cais do Sodré, 2 estações, 4 minutos
+Saída às 08h30 · Belém · barco para Cacilhas · fim do dia no Ponto Final, às 16h.
 
-09h10 — Cais do Sodré -> Alcântara-Mar
-- Placas para os comboios da CP, Linha de Cascais
+08h30 — Hotel -> Cais do Sodré
+- A pé: 15 a 20 minutos descendo pela Baixa até o rio
+- Ou metrô: Rossio, Linha Verde sentido Cais do Sodré, 2 estações
+- Ou dois Uber
+
+09h00 — Cais do Sodré -> Belém
+- Placas para os comboios da CP, Linha de Cascais, sentido Cascais
 - Valide o Zapping na entrada da plataforma
-- Qualquer trem serve -> descer em Alcântara-Mar (segunda estação), 4 minutos
+- Descer em Belém, a terceira parada (Santos, Alcântara-Mar, Belém), 7 a 10
+  minutos. Não descer em Alcântara-Mar.
 - Valide na saída
-- 5 min a pé até a LX Factory, passando sob o viaduto
 
-09h30 — LX Factory (45 min)
-- Lojas, cafés, arte urbana. Aos domingos tem feira.
-
-10h30 — Alcântara-Mar -> Belém
-- Mesma linha, mesmo sentido -> descer em Belém (próxima estação), 4 minutos
-- Valide na entrada e na saída
-- Atravesse a passagem e caminhe 8 min até o Mosteiro
-
-11h00 — Mosteiro dos Jerónimos (45 min)
+09h30 — Mosteiro dos Jerónimos (40 a 45 min)
+- Da estação, atravesse a passagem e caminhe 8 min até o Mosteiro
 - Fotos da fachada
-- Entrar apenas na Igreja de Santa Maria de Belém, entrada gratuita
+- Igreja de Santa Maria de Belém, entrada gratuita, se estiver aberta
 
-11h50 — A pé: Jerónimos -> Padrão dos Descobrimentos, 7 minutos
+10h20 — Padrão dos Descobrimentos (25 min, fotos)
+- 7 minutos a pé do Mosteiro
 
-12h00 — Padrão dos Descobrimentos (30 min, fotos)
+11h00 — Torre de Belém (25 a 30 min, fotos externas)
+- A pé pela orla, 10 a 15 minutos, plano
 
-13h00 — Almoço em Belém
-- Adega de Belém — R. de Belém 40 — +351 21 363 9167
-  - Bacalhau com natas ou à Brás (apostas seguras, sem espinha)
-  - Bacalhau à lagareiro ou assado no forno do chef
-  - Entrecosto com migas à alentejana, a especialidade de carne da casa
-- O Pedrouços — Doca de Belém — +351 21 364 4475
-  - Peixe grelhado inteiro (robalo ou dourada), mais leve
-  - Um cliente comenta que os funcionários limpam o peixe se você pedir
+11h45 — Petiscos e Pastéis de Belém
+- Um restaurante só para os petiscos, e os pastéis de sobremesa. Nada de
+  refeição grande: a reserva no Ponto Final é às 16h.
+- Adega de Belém — R. de Belém 40
+  - Pastel de bacalhau, chouriço assado, camarão ao alho, queijos
+- Taberna dos Ferreiros — Travessa dos Ferreiros a Belém 5
+  - Polvo, frutos do mar, sardinhas. Mais informal.
+- Pastéis de Belém — R. de Belém 84, pastéis com café, 20 a 30 min
+  - Duas filas diferentes. A da rua (viagem) é longa; a de dentro, para
+    sentar, costuma andar mais rápido.
 
-14h30 — A pé pela orla até a Torre de Belém, 10 a 15 minutos, plano
+13h15 — Belém -> Cais do Sodré
+- Estação Belém, na Av. da Índia: da Rua de Belém, passagem sob a linha
+  férrea, 8 min a pé
+- Trem sentido Cais do Sodré, 7 a 10 minutos. É terminal, todo mundo desce.
+- Valide o Zapping na entrada e na saída
 
-14h45 — Torre de Belém (30 min, fotos externas)
+13h45 — Cais do Sodré -> Cacilhas, de barco
+- O terminal fluvial fica ao lado da estação de trem, do lado do rio
+- O Zapping vale no barco: valide na catraca do terminal
+- Mirem uma saída entre 14h00 e 14h15, conferindo o horário de domingo
+- Travessia de cerca de 10 minutos; chegada em Cacilhas entre 14h15 e 14h30
 
-15h30 — Pastéis de Belém
-- R. de Belém 84, 10 min a pé desde a Torre
-- Duas filas diferentes. A da rua (viagem) é longa; a de dentro, para sentar,
-  costuma andar mais rápido — e com 8 pessoas vale sentar.
+16h00 — Ponto Final, mesa já reservada para 8
+- Do terminal de Cacilhas, à direita pelo Cais do Ginjal, junto ao rio,
+  10 a 15 minutos a pé, com Lisboa e a Ponte 25 de Abril na outra margem
+- Chegada entre 15h00 e 15h15; a espera até a mesa é no cais
+- Pôr do sol às 17h16, já à mesa. É o fim do dia: daqui, só a volta.
 
-16h45 — Belém -> Chiado, 25 a 30 minutos no total
-  1. Estação Belém, na Av. da Índia. Da loja dos Pastéis, atravessem a passagem
-     sob a linha férrea, 8 min a pé. Valide o Zapping na entrada. Peguem
-     qualquer trem da Linha de Cascais, sentido Cais do Sodré.
-  2. Descer em Cais do Sodré (8 min). É terminal, todo mundo desce.
-  3. Validar o Zapping na saída da plataforma. Obrigatório.
-  4. Seguir para o metrô sem sair do prédio. Procurem as placas com o M vermelho.
-     O metrô fica num nível mais baixo.
-  5. Validar o Zapping na entrada do metrô. Sim, de novo — são dois sistemas.
-  6. Linha Verde, sentido Telheiras. Cais do Sodré é terminal, só há um sentido.
-  7. Descer na primeira parada: Baixa-Chiado (2 min).
-  8. Sair pelas placas "Largo do Chiado" / "Rua Garrett". As escadas rolantes
-     sobem vocês do nível do rio até o alto do Chiado sem um degrau a pé.
-     Não peguem a saída "Rua do Crucifixo" — deixa vocês lá embaixo.
-
-17h15 — Saída no Largo do Chiado
-- Cervejaria Trindade a 6 minutos a pé, plano:
-  Rua Garrett -> Largo do Carmo -> Rua Nova da Trindade
-
-17h30 — Jantar: Cervejaria Trindade
-- cervejariatrindade.pt — reservar num dos salões dos azulejos
+Volta — Cacilhas -> hotel
+- A pé pelo Cais do Ginjal até o terminal de Cacilhas, 10 a 15 minutos.
+  Já é depois do pôr do sol, num trecho com pouca iluminação.
+- Barco até Cais do Sodré, cerca de 10 minutos
+- Linha Verde sentido Telheiras até o Rossio (2 estações), ou 15 a 20 min a pé
 
 
 ---------------------------------------------------------------

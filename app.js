@@ -98,7 +98,10 @@ const ICONES = {
    e não "Maps", porque no papel o rótulo é a única coisa que sobra. */
 function linksHtml(o, extra) {
   const l = [];
-  const mapaHref = q => 'https://www.google.com/maps/search/?api=1&amp;query=' + encodeURIComponent(q);
+  // `mapa` é uma busca em texto livre; um link https:// (o pino exato,
+  // compartilhado do próprio Maps) passa como está.
+  const mapaHref = q => /^https:\/\//.test(q) ? esc(q)
+    : 'https://www.google.com/maps/search/?api=1&amp;query=' + encodeURIComponent(q);
   const abrir = (href, icone, rotulo) =>
     `<a class="lnk" href="${href}" target="_blank" rel="noopener">${icone}${rotulo}</a>`;
   if (o.tel && o.zap) l.push(abrir('https://wa.me/' + o.tel.replace(/\D/g, ''), ICONES.zap, 'WhatsApp'));
@@ -200,6 +203,7 @@ const dayOf = id => DAYS.find(d => d.id === id);
 const PENDENCIAS = {
   '2026-12-11': ['Cartões Viva Viagem com Zapping, na máquina do Rossio — do aeroporto ao hotel é Uber, nada a comprar', 'Almoço na Casa do Alentejo e jantar no Trama — reservados'],
   '2026-12-12': ['Ingresso do Castelo de São Jorge, comprado online na véspera — o do Oceanário já está comprado'],
+  '2026-12-13': ['Nada a comprar: mesa no Ponto Final às 16h já reservada · trem e barco saem do saldo Zapping'],
   '2026-12-14': ['Navigo Semaine no guichê de Porte de Clignancourt, antes do metrô das 15h45 · uma foto de rosto 2,5×3 cm por pessoa'],
   '2026-12-15': ['Reserva de mesa no app da Disneyland Paris'],
   '2026-12-17': ['Le Son de la Terre 18h50 — a Torre Eiffel (10h30, até o topo) e o cruzeiro do Sena já estão comprados'],
@@ -244,10 +248,10 @@ const MODO_FIXO = {
   '2026-12-11|Hotel Inn Rossio': 'Uber',
   '2026-12-12|Hotel → Oceanário': 'metrô',
   '2026-12-12|Uber/Bolt até o Castelo': 'Uber',
-  '2026-12-13|Hotel → Cais do Sodré': 'metrô',
-  '2026-12-13|Cais do Sodré → Alcântara-Mar': 'trem',
-  '2026-12-13|Alcântara-Mar → Belém': 'trem',
-  '2026-12-13|Belém → Chiado, 25–30 min': 'trem',
+  '2026-12-13|Cais do Sodré → Belém': 'trem',
+  '2026-12-13|Belém → Cais do Sodré': 'trem',
+  '2026-12-13|Cais do Sodré → Cacilhas': 'barco',
+  '2026-12-13|Cacilhas → hotel': { modo:'barco', ate:'o hotel' },
   '2026-12-14|Uber Orly → hotel': { modo:'avião', ate:'Paris-Orly' },
   // Parada sem deslocamento: o "a pé" padrão sugeriria uma caminhada que não
   // existe.
