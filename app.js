@@ -335,11 +335,11 @@ const MODO_FIXO = {
   // estação e o pé do Arco é a pé, por baixo da praça.
   '2027-01-01|Arco do Triunfo, acesso subterrâneo': { modo:'a pé', ate:'o pé do Arco, pela passagem subterrânea' },
   '2027-01-01|Étoile → Concorde': { modo:'metrô', ate:'a Place de la Concorde' },
-  // Às 15h30 o grupo se divide: os dois que patinam pegam a Linha 1 e os
-  // seis ficam na pirâmide até as 17h30. As pernas seguem os dois; o trajeto
-  // dos seis está na linha "Como chegar" do jantar.
+  // Às 15h30 os oito vão juntos ao Grand Palais. Lá o grupo se divide: os
+  // dois que patinam entram na pista, os seis esperam na Pont Alexandre III.
   '2027-01-01|Patinação no Grand Palais': { modo:'metrô', ate:'Champs-Élysées-Clemenceau' },
-  '2027-01-01|Jantar — Le Megève': { modo:'a pé', ate:'a varanda sobre a pista' },
+  '2027-01-01|Pont Alexandre III, para quem não patina': { modo:'a pé', ate:'a Pont Alexandre III' },
+  '2027-01-01|Jantar — Le Megève': { modo:'a pé', ate:'a fachada do Grand Palais' },
   '2027-01-01|Se o Le Megève não abrir no dia 1º': { modo:'metrô', ate:'as Tuileries' },
   '2027-01-01|Volta ao hotel': { modo:'metrô', ate:'o hotel' },
   '2027-01-02|Almoço nas Galeries Lafayette': { modo:'metrô', ate:'Opéra' },
