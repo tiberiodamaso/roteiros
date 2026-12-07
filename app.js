@@ -218,7 +218,7 @@ const PENDENCIAS = {
   '2026-12-27': ['Mesa no Stiegl-Keller, conferindo o horário de domingo · ingresso da Fortaleza só na bilheteria — as passagens da ÖBB já estão compradas'],
   '2026-12-28': ['Uber dos dois lados, nada a comprar · confirmar a franquia de bagagem despachada — o voo VIE → ZAG já está comprado'],
   '2026-12-31': ['Nada a comprar: Uber CDG → Hotel du Cadran — o voo já está comprado'],
-  '2027-01-01': ['Dois ingressos da tarde do Grand Palais de Glace, entrada às 16h · mesa para oito no Le Megève às 18h'],
+  '2027-01-01': ['Mesa para oito no Le Megève às 18h — os dois ingressos da patinação já estão comprados'],
   '2027-01-02': ['Uber hotel → ORLY às 15h10, para chegar às 16h00 · nada a comprar: o almoço nas Galeries Lafayette é em balcão, sem reserva'],
 };
 
@@ -479,7 +479,7 @@ function finance() {
       ] },
 
     { k:'passeios', titulo:'Passeios e ingressos', tom:'#b4552f', kid:0.5,
-      itens:'Oceanário, Disney, Eiffel, Sena, Lindt e o hóquei comprados; Plitvice e a patinação fechados; o resto estimado',
+      itens:'Oceanário, Disney, Eiffel, Sena, Lindt, o hóquei e a patinação comprados; Plitvice fechado; o resto estimado',
       linhas:[
         { n:'Oceanário de Lisboa', fam:436.92 },
         { n:'Disney Paris, dois dias', fam:2030.51 },
@@ -487,9 +487,8 @@ function finance() {
         { n:'Cruzeiro no Sena — Bateaux-Mouches', fam:186.89 },
         { n:'Lindt Home of Chocolate', fam:215.41 },
         { n:'Hóquei no gelo em Viena — VIC × FTC', fam:691 },
-        // Só dois patinam: um adulto e a criança. A criança tem 10 anos e cai
-        // no "Adulte ou enfant +10 ans" (32 €), não no "Enfant -10 ans" (18 €).
-        { n:'Patinação no Grand Palais — 2 ingressos da tarde, 32 € cada', fam:e(64) },
+        // Só dois patinam: um adulto e a criança. Comprados em 07/12/2026.
+        { n:'Patinação no Grand Palais — 2 ingressos da tarde', fam:411.12 },
         // Preço fechado e por cabeça (R$ 535 na planilha das outras famílias).
         // Sem rótulo de pagamento: esta tela informa o custo, não o caixa.
         { n:'Excursão a Plitvice, com a entrada do parque — R$ 534 por pessoa', v:534.04, kid:1 },
