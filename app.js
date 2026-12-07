@@ -209,7 +209,7 @@ const PENDENCIAS = {
   '2026-12-17': ['Le Son de la Terre 18h50 — a Torre Eiffel (10h30, até o topo) e o cruzeiro do Sena já estão comprados'],
   '2026-12-18': ['Nada a comprar: o TGV, o bilhete Basel → Interlaken, e a reserva de assento do panorâmico já estão resolvidos; até a Gare de Lyon é Uber às 05h45', 'Pedir a Interlaken Guest Card no check-in'],
   '2026-12-19': ['Bilhete Interlaken Ost → Grindelwald (véspera) · teleférico do First só na bilheteria, depois das webcams'],
-  '2026-12-20': ['Bilhete Interlaken Ost → Zürich HB (véspera) · avulso zona 110'],
+  '2026-12-20': ['Nada a comprar para o trem: o IC 819 das 11h59 já está comprado · em Zurique, avulso zona 110'],
   '2026-12-21': ['Passe diário com as zonas até Kilchberg, comprado às 9h'],
   '2026-12-22': ['Bilhete Zürich HB → Engelberg (véspera) · teleférico do Titlis só na base · Ice Flyer à parte'],
   '2026-12-23': ['Uber até a Zürich HB · jantar reservado perto da estação — o Nightjet já está comprado'],
@@ -450,7 +450,7 @@ function finance() {
       ] },
 
     { k:'trens', titulo:'Trens e Uber', tom:'#2f6b4f', kid:0.5,
-      itens:'Seis itens com preço fechado; sobram os bilhetes suíços avulsos e os Uber',
+      itens:'Sete itens com preço fechado; sobram os bilhetes suíços avulsos e os Uber',
       linhas:[
         { n:'TGV Lyria Paris → Basel', fam:1143.76 },
         { n:'Basel → Interlaken, via Luzern', fam:426 },
@@ -461,7 +461,7 @@ function finance() {
         { n:'Swiss Half Fare Card — 2 adultos, criança com o Family Card', v:1023.02, kid:0 },
         { n:'Reserva de assento do Luzern–Interlaken Express', fam:251.31 },
         { n:'ÖBB Viena ⇄ Salzburgo, ida e volta', fam:1526.52 },
-        { n:'Interlaken Ost → Zürich HB — CHF 37,50 por adulto', v:f(37.5), kid:0, est:true },
+        { n:'Interlaken Ost → Zürich HB — IC 819, 11h59 → 13h58', fam:710.41 },
         // Desde 02/12/2026 todo trecho aeroporto/estação ⇄ hotel é de Uber,
         // inclusive os quatro transfers que estavam pagos. São 12 trechos (os
         // dois de Interlaken saem no ônibus da Guest Card), sempre 2 Uber XL.
