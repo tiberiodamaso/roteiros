@@ -201,7 +201,7 @@ BLOCO 3 — COMPRAR NA VÉSPERA OU NO DIA. Não antecipem.
     ATENÇÃO: na lista de vocês estava escrito "Zurique/Grindelwald". Grindelwald
     é bate-volta a partir de INTERLAKEN, no dia 19/12. Zurique só entra no
     roteiro a partir do dia 20.
-44. Bilhete INTERLAKEN OST -> ZÜRICH HB, 20/12 — app SBB, na véspera
+44. Bilhete INTERLAKEN OST -> ZÜRICH HB, 20/12 — COMPRADO: IC 819, 11h59 -> 13h58
 45. Bilhete ZÜRICH HB -> ENGELBERG ida e volta, 22/12 — app SBB, na véspera
 46. Bilhetes urbanos de Zurique, Viena e Zagreb — no dia, conforme a seção de
     transporte
@@ -1937,14 +1937,14 @@ Manhã
   última volta pela Höheweg.
 
 TRECHO — Interlaken Ost -> Zürich HB
-- Trem direto, sem baldeação, cerca de 2 horas, de hora em hora
+- Bilhete comprado: IC 819, saída 11h59 da Interlaken Ost, chegada 13h58 na
+  Zürich HB. Direto, sem baldeação.
 - Percurso: Interlaken Ost -> Spiez -> Thun -> Berna -> Olten -> Zürich HB
-- Normalmente é a linha IC8. Confirmem no app SBB na véspera.
 - Não há reserva de assento obrigatória. Cheguem à plataforma com 15 minutos de
   antecedência e embarquem perto dos bagageiros, no fim do vagão.
 - Sentem do lado esquerdo no trecho Interlaken–Spiez: o trem margeia o Lago de
   Thun quase o tempo todo.
-- Meta: embarcar por volta do meio-dia e chegar por volta das 14h00
+- Embarque às 11h59, chegada às 13h58
 
 CHEGADA A ZURIQUE — três formas de ir ao hotel
 - Recomendada com 8 pessoas e bagagem: 2 Uber XL ou táxi na saída Bahnhofplatz.
