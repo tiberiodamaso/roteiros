@@ -218,6 +218,7 @@ const PENDENCIAS = {
   '2026-12-27': ['Mesa no Stiegl-Keller, conferindo o horário de domingo · ingresso da Fortaleza só na bilheteria — as passagens da ÖBB já estão compradas'],
   '2026-12-28': ['Uber dos dois lados, nada a comprar · confirmar a franquia de bagagem despachada — o voo VIE → ZAG já está comprado'],
   '2026-12-31': ['Nada a comprar: Uber CDG → Hotel du Cadran — o voo já está comprado'],
+  '2027-01-01': ['Dois ingressos da tarde do Grand Palais de Glace, entrada às 16h · mesa para oito no Le Megève às 18h'],
   '2027-01-02': ['Uber hotel → ORLY às 15h10, para chegar às 16h00 · nada a comprar: o almoço nas Galeries Lafayette é em balcão, sem reserva'],
 };
 
@@ -334,8 +335,12 @@ const MODO_FIXO = {
   // estação e o pé do Arco é a pé, por baixo da praça.
   '2027-01-01|Arco do Triunfo, acesso subterrâneo': { modo:'a pé', ate:'o pé do Arco, pela passagem subterrânea' },
   '2027-01-01|Étoile → Concorde': { modo:'metrô', ate:'a Place de la Concorde' },
-  '2027-01-01|Jantar — Casa Festa': { modo:'a pé', ate:'a Rue Jean-Jacques Rousseau' },
-  '2027-01-01|Se a Casa Festa não abrir no dia 1º': { modo:'a pé', ate:'as Tuileries ou a Rue Sainte-Anne' },
+  // Às 15h30 o grupo se divide: os dois que patinam pegam a Linha 1 e os
+  // seis ficam na pirâmide até as 17h30. As pernas seguem os dois; o trajeto
+  // dos seis está na linha "Como chegar" do jantar.
+  '2027-01-01|Patinação no Grand Palais': { modo:'metrô', ate:'Champs-Élysées-Clemenceau' },
+  '2027-01-01|Jantar — Le Megève': { modo:'a pé', ate:'a varanda sobre a pista' },
+  '2027-01-01|Se o Le Megève não abrir no dia 1º': { modo:'metrô', ate:'as Tuileries' },
   '2027-01-01|Volta ao hotel': { modo:'metrô', ate:'o hotel' },
   '2027-01-02|Almoço nas Galeries Lafayette': { modo:'metrô', ate:'Opéra' },
   '2027-01-02|Volta ao hotel pelas malas': { modo:'metrô', ate:'École Militaire' },
@@ -474,7 +479,7 @@ function finance() {
       ] },
 
     { k:'passeios', titulo:'Passeios e ingressos', tom:'#b4552f', kid:0.5,
-      itens:'Oceanário, Disney, Eiffel, Sena, Lindt e o hóquei comprados; Plitvice fechado; o resto estimado',
+      itens:'Oceanário, Disney, Eiffel, Sena, Lindt e o hóquei comprados; Plitvice e a patinação fechados; o resto estimado',
       linhas:[
         { n:'Oceanário de Lisboa', fam:436.92 },
         { n:'Disney Paris, dois dias', fam:2030.51 },
@@ -482,6 +487,9 @@ function finance() {
         { n:'Cruzeiro no Sena — Bateaux-Mouches', fam:186.89 },
         { n:'Lindt Home of Chocolate', fam:215.41 },
         { n:'Hóquei no gelo em Viena — VIC × FTC', fam:691 },
+        // Só dois patinam: um adulto e a criança. A criança tem 10 anos e cai
+        // no "Adulte ou enfant +10 ans" (32 €), não no "Enfant -10 ans" (18 €).
+        { n:'Patinação no Grand Palais — 2 ingressos da tarde, 32 € cada', fam:e(64) },
         // Preço fechado e por cabeça (R$ 535 na planilha das outras famílias).
         // Sem rótulo de pagamento: esta tela informa o custo, não o caixa.
         { n:'Excursão a Plitvice, com a entrada do parque — R$ 534 por pessoa', v:534.04, kid:1 },

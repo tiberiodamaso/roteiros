@@ -95,7 +95,7 @@ export const CITIES = [
     hotel:'Hotel du Cadran', ci:'31/12 (qui) 15h00', co:'02/01 (sáb) 12h00',
     end:'10 Rue du Champ de Mars, 75007 Paris', app:'Hotéis.com',
     mapa:'Hotel du Cadran, 10 Rue du Champ de Mars, Paris',
-    resumo:'Base no 7º arrondissement: Torre Eiffel a 15 minutos a pé, Rue Cler na porta, Louvre e Tuileries no dia 1º.',
+    resumo:'Base no 7º arrondissement: Torre Eiffel a 15 minutos a pé, Rue Cler na porta, Louvre, Tuileries e a pista do Grand Palais no dia 1º.',
     dias:['2026-12-31','2027-01-01','2027-01-02'],
     dicas:[
       ['NÃO comprem o Navigo Semaine de novo','São dois dias e meio com poucos deslocamentos. Em 31/12 o transporte é gratuito em toda a Île-de-France a partir das 17h, e segue grátis até o meio-dia do dia 1º.'],
@@ -368,7 +368,7 @@ export const DAYS = [
       B('sem reserva de jantar','O jantar da virada',['Não há mesa reservada nem ceia montada: a decisão do jantar do dia 31 continua em aberto.','Uma saída é comer no hotel com as compras da Rue Cler feitas à tarde, antes de sair para a virada.','Se a escolha for restaurante de bairro, contem com casa cheia e menu fixo — no Réveillon é o padrão — e reservem antes, não na hora.']),
       B('alternativa','Champs-Élysées, o evento oficial',['Avenida aberta a pedestres às 19h; mapping no Arco do Triunfo ~23h50 e fogos à meia-noite. Gratuito, sem reserva.','Na prática: multidão enorme, revista na entrada, cinco horas em pé no frio, banheiros quase inexistentes, proibição de álcool e vidro, estações fechando durante o evento.','Reúne centenas de milhares de pessoas em pé, por horas, sem lugar para sentar — o que o torna inviável para uma pessoa idosa.','O grupo pode se dividir: quem quiser sai às 18h30 e volta de metrô de madrugada (transporte gratuito). Combinem reencontro **no hotel**, não no meio da multidão: a rede de celular satura à meia-noite.']),
     ] },
-  { id:'2027-01-01', label:'01/01', wd:'sexta', city:'paris2', title:'Arco do Triunfo, Tuileries e o Louvre por fora',
+  { id:'2027-01-01', label:'01/01', wd:'sexta', city:'paris2', title:'Arco do Triunfo, Louvre por fora e patinação no Grand Palais',
     sun:['08:44','17:01'],
     blocks:[
       B('manhã','Sem pressa',['Vocês viraram o ano. Café da manhã no hotel, sem pressa.','O sol nasce ~08h45 e se põe ~17h00. O dia de luz é curto: planejem sair até as 10h15.']),
@@ -379,10 +379,11 @@ export const DAYS = [
       B('12h10','Jardin des Tuileries, entrando pelo portão oeste',['Vocês vão para leste, na direção do Louvre — o jardim fica mais monumental conforme se aproxima do palácio.','Os dois espelhos d’água octogonais · os chalés de artesanato do maior mercado de Natal da cidade, ~100 chalés · a roda-gigante, com o eixo histórico inteiro visto de cima · a pista de patinação grande · carrossel, tobogã gigante e trenzinho.','Barracas de vinho quente, crepes, raclette e churros. O mercado funciona no dia 1º, das 11h às 23h45 — uma das poucas coisas abertas, e isso é uma vantagem enorme.','É a parte dos dois dias em Paris pensada para a criança. Levem gorro e luvas: o vento corre livre no eixo.']),
       B('14h30','Arc de Triomphe du Carrousel',['Arco pequeno de 1806, já colado ao Louvre. Parem embaixo e olhem para oeste: Obelisco, Champs-Élysées e Arco do Triunfo em linha reta — o Eixo Histórico, percorrido hoje de ponta a ponta, do Arco até aqui.']),
       B('15h00','Cour Napoléon e a pirâmide',['Pátio aberto, gratuito e plano. Não há catraca nem fila, e com o museu fechado o fluxo é menor.','Fotografem a pirâmide com os espelhos d’água e o reflexo das fachadas de Napoleão III — o enquadramento clássico.','Vale 10 minutos na Cour Carrée, o pátio renascentista dos fundos, silencioso e vazio: atravessem o Pavillon Sully.']),
-      B('16h00','A hora azul, o motivo de estar aqui no fim da tarde',['Entre 16h30 e 17h30 a pirâmide acende por dentro enquanto o céu ainda tem cor, e vocês já estarão posicionados.','**O Carrousel du Louvre não abre em 1º de janeiro**, então não há galeria aquecida sob o pátio para quem cansar. Entre o fim da hora azul e o jantar não existe abrigo por perto — vistam-se para ficar fora.']),
-      B('19h00','Jantar — Casa Festa',['**Como chegar**: do pátio do Louvre são 700 m a pé, uns 10 min, pela Rue Saint-Honoré e a Rue du Louvre. É o **16 Rue Jean-Jacques Rousseau**.','Pizzaria franco-italiana de bairro, com mesa, terraço e reserva — pizza e massa, longe dos 35 a 50 € por pessoa das brasseries da Rue de Rivoli.','**Reservem para oito ainda em dezembro, e confirmem duas coisas na ligação**: se abrem em 1º de janeiro e se sentam oito numa mesa só. Nenhuma das duas está publicada em lugar nenhum.','Jantar em Paris começa a ser servido às 19h. **Peçam o primeiro horário que a casa der**: entre o fim da hora azul, às 17h30, e a abertura, não há onde se abrigar por perto.']),
-      B('plano B','Se a Casa Festa não abrir no dia 1º',['**Mercado das Tuileries**: funciona até 23h45 no dia 1º, não precisa de reserva e atende oito pessoas em balcões. Tartiflette, raclette, crepe e vinho quente por uns 15 a 20 € por pessoa. Fica no caminho de volta.','**Rue Sainte-Anne**, 10 min a pé do pátio pela Avenue de l’Opéra: é a rua japonesa de Paris, com ramen e udon de 10 a 18 €. Higuma no 32 bis, Sapporo Ramen no 37, Kunitora-ya no 39, Laï Laï Ken no 7.','A Rue Sainte-Anne também é aposta: **1º de janeiro é feriado grande no Japão** e parte das casas fecha nessa semana. A rua pode estar inteira aberta ou inteira às escuras.','**A compra da Rue Cler feita em 31/12 é a única saída que não depende de nada estar aberto.** Comprem pensando nisso.']),
-      B('21h00','Volta ao hotel',['**Como chegar**: Louvre-Rivoli, a 4 min a pé do restaurante. **Linha 1** direção La Défense até Concorde, 3 estações.','Baldeação **Linha 8** direção Balard até École Militaire, 3 estações. ~25 min no total.']),
+      B('16h00','A hora azul, o motivo de estar aqui no fim da tarde',['Os seis que não patinam ficam no pátio. Entre 16h30 e 17h30 a pirâmide acende por dentro enquanto o céu ainda tem cor.','**O Carrousel du Louvre não abre em 1º de janeiro**, então não há galeria aquecida sob o pátio para quem cansar. Vistam-se para ficar fora até as 17h30.']),
+      B('16h00','Patinação no Grand Palais',['**Como chegar**: só os dois que patinam saem do pátio, às 15h30. Estação Palais Royal–Musée du Louvre, **Linha 1** direção La Défense, 3 estações até Champs-Élysées-Clemenceau, e 5 min a pé.','Dois ingressos da tarde, um adulto e a criança, com entrada às 16h. O bilhete vale até as 19h, sem limite de duração dentro desse horário: até 3 horas de gelo.','Com 10 anos a criança já entra no ingresso “Adulte ou enfant +10 ans”, de 32 €; o de 18 € é para menores de 10. Patins inclusos.','**Luvas são obrigatórias na pista.** Bolsas até 30×40×20 cm, com armários.','A pista não tem monitor: menores de 14 anos patinam com um adulto responsável.','A decoração desta edição é de Harry Potter, com uma lua de 16 m sobre a pista. O sol se põe às 17h01, então a nave de vidro escurece durante a sessão.','Só entra na área da pista quem tem ingresso. Os outros seis encontram os dois no restaurante.']),
+      B('18h00','Jantar — Le Megève',['**Como chegar**: os seis saem da pirâmide às 17h30. Estação Palais Royal–Musée du Louvre, **Linha 1** direção La Défense, 3 estações até Champs-Élysées-Clemenceau, e 5 min a pé. Os dois que patinam sobem quando saírem do gelo, no máximo às 19h.','Restaurante alpino no Balcon de l’Horloge, a varanda do Grand Palais sobre a pista. Tem entrada própria pela fachada e não exige ingresso de patinação.','Raclette à vontade a 34 € por pessoa. Tábuas de frios de 14 a 16 €, sobremesa 9 €, vinho da Savoie 8 € a taça. O preço para criança não está publicado.','Abre das 18h às 23h. **Reservem para oito às 18h**, pelo site ou pelo telefone, e confirmem se abrem em 1º de janeiro: o horário do feriado não está publicado.']),
+      B('plano B','Se o Le Megève não abrir no dia 1º',['**Mercado das Tuileries**: funciona até 23h45 no dia 1º, não precisa de reserva e atende oito pessoas em balcões. Tartiflette, raclette, crepe e vinho quente por uns 15 a 20 € por pessoa. Fica a 1 estação, **Linha 1** direção Château de Vincennes até Concorde.','Os quiosques de comida dentro do Grand Palais ficam na área da pista e atendem só quem tem ingresso.','**A compra da Rue Cler feita em 31/12 é a única saída que não depende de nada estar aberto.** Comprem pensando nisso.']),
+      B('20h30','Volta ao hotel',['**Como chegar**: Champs-Élysées-Clemenceau, a 5 min a pé. **Linha 13** direção Châtillon-Montrouge, 1 estação até Invalides.','Baldeação **Linha 8** direção Balard até École Militaire, 2 estações. ~20 min no total.']),
     ] },
   { id:'2027-01-02', label:'02/01', wd:'sábado', city:'paris2', title:'Último dia — e voo às 20h35 de ORLY',
     sun:['08:44','17:02'], travel:{ from:'Paris (Orly)', to:'São Paulo (GRU)', mode:'voo 20h35 → 06h50 de 03/01' },
@@ -506,9 +507,9 @@ export const RESTAURANTES = [
   { id:'p29', dia:'2026-12-31', ref:'jantar do Réveillon', local:'A escolher', city:'paris2',
     mapa:'restaurantes na Rue Cler, Paris',
     n:'Continua em aberto: comer no hotel com as compras da Rue Cler feitas à tarde, ou mesa em restaurante de bairro. Em 31 de dezembro as casas do 7º servem menu fixo de Réveillon e lotam — se a escolha for restaurante, reservem com semanas de antecedência.' },
-  { id:'p26', dia:'2027-01-01', ref:'jantar', local:'Casa Festa, 16 Rue Jean-Jacques Rousseau', city:'paris2', urgente:true,
-    mapa:'Casa Festa, 16 Rue Jean-Jacques Rousseau, 75001 Paris',
-    n:'Pizzaria franco-italiana a 10 min a pé do Louvre. Ao ligar, confirmem as duas coisas que não estão publicadas: se abrem em 1º de janeiro e se sentam oito numa mesa só. Peçam o primeiro horário do jantar. Se não abrirem, o mercado das Tuileries vai até 23h45 e não precisa de reserva.' },
+  { id:'p31', dia:'2027-01-01', ref:'jantar', local:'Le Megève, Grand Palais', city:'paris2', urgente:true,
+    mapa:'Le Megève, Grand Palais, 3 Avenue du Général Eisenhower, 75008 Paris', tel:'+33 1 47 59 57 14', url:'https://restaurant-lemegeve.fr/', urlN:'Site do restaurante',
+    n:'Raclette à vontade na varanda sobre a pista do Grand Palais, 34 € por pessoa. Abre das 18h às 23h; reservem para oito às 18h e confirmem se abrem em 1º de janeiro. Se não abrirem, o mercado das Tuileries vai até 23h45 e fica a 1 estação.' },
 ];
 
 /* Endereço de cada parada da timeline, indexado por `data|título do bloco` —
@@ -777,10 +778,11 @@ export const LUGARES = {
   '2027-01-01|Jardin des Tuileries, entrando pelo portão oeste': { mapa:'Jardin des Tuileries, Paris' },
   '2027-01-01|Arc de Triomphe du Carrousel': { mapa:'Arc de Triomphe du Carrousel, Paris' },
   '2027-01-01|Cour Napoléon e a pirâmide': { mapa:'Cour Napoléon, Museu do Louvre, Paris' },
-  '2027-01-01|Jantar — Casa Festa': { res:'p26' },
-  '2027-01-01|Se a Casa Festa não abrir no dia 1º': { mapa:'Marché de Noël des Tuileries, Paris', mapaN:'Mercado das Tuileries', extras:[
-    { n:'Rue Sainte-Anne', mapa:'Rue Sainte-Anne, 75001 Paris' },
+  '2027-01-01|Patinação no Grand Palais': { mapa:'Grand Palais, 3 Avenue du Général Eisenhower, 75008 Paris', mapaN:'Grand Palais', url:'https://legrandpalaisdeglace.fr/', urlN:'Site da pista', extras:[
+    { n:'Champs-Élysées-Clemenceau (L1)', mapa:'Métro Champs-Élysées-Clemenceau, Paris' },
   ] },
+  '2027-01-01|Jantar — Le Megève': { res:'p31' },
+  '2027-01-01|Se o Le Megève não abrir no dia 1º': { mapa:'Marché de Noël des Tuileries, Paris', mapaN:'Mercado das Tuileries' },
 
   '2027-01-02|Almoço nas Galeries Lafayette': { mapa:'Galeries Lafayette Haussmann, 40 Boulevard Haussmann, 75009 Paris', mapaN:'Galeries Lafayette', url:'https://www.galerieslafayette.com/m/magasin-haussmann/informations-pratiques', urlN:'Horários da loja', extras:[
     { n:'Opéra (L8)', mapa:'Métro Opéra, Paris' },

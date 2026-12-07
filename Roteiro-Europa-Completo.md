@@ -3207,7 +3207,7 @@ JANTAR DE 31/12
 
 
 ---------------------------------------------------------------
-01/01/2027 (SEXTA) — ARCO DO TRIUNFO, TUILERIES E LOUVRE POR FORA
+01/01/2027 (SEXTA) — ARCO DO TRIUNFO, LOUVRE POR FORA E PATINAÇÃO NO GRAND PALAIS
 ---------------------------------------------------------------
 
 ESTE É O DIA DO LOUVRE
@@ -3334,69 +3334,67 @@ Manhã — sem pressa
   das 19h45. Vale a passada de 10 minutos: atravessem o Pavillon Sully, o arco
   central da fachada leste.
 
-16h00 às 17h30 — A HORA AZUL, que é o motivo de estar aqui no fim da tarde
+O GRUPO SE DIVIDE ÀS 15h30
+Dois ingressos de patinação foram comprados para o Grand Palais de Glace, um
+adulto e a criança. Os outros seis ficam na pirâmide para a hora azul e
+reencontram os dois no jantar, no próprio Grand Palais.
+
+16h00 às 17h30 — A HORA AZUL, para os seis que não patinam
 - O sol se põe por volta das 17h00 em 1º de janeiro
-- Entre 16h30 e 17h30 a pirâmide acende por dentro enquanto o céu ainda tem cor.
-  É a melhor luz possível para a foto, e vocês já estarão posicionados.
+- Entre 16h30 e 17h30 a pirâmide acende por dentro enquanto o céu ainda tem cor
 - O CARROUSEL DU LOUVRE NÃO ABRE EM 1º DE JANEIRO. A galeria subterrânea sob o
-  pátio não serve de abrigo hoje
-- ENTRE O FIM DA HORA AZUL (17h30) E O JANTAR (19h) NÃO HÁ ABRIGO POR PERTO.
-  Vistam-se para ficar fora, ou peçam o primeiro horário do jantar
+  pátio não serve de abrigo hoje. Vistam-se para ficar fora até as 17h30
 - Fechados no dia 1º: Galeries Lafayette (Haussmann e Champs-Élysées),
   Printemps, Le Bon Marché, BHV e o Carrousel du Louvre. A única exceção é a
-  Samaritaine, 9 Rue de la Monnaie, 12h às 20h, a 10 min a pé — fora do
-  roteiro, mas é o recurso se alguém não aguentar o frio
+  Samaritaine, 9 Rue de la Monnaie, 12h às 20h, a 10 min a pé
 
-19h00 — JANTAR: CASA FESTA
-- 16 Rue Jean-Jacques Rousseau, 75001. Do pátio do Louvre são 700 m a pé, uns
-  10 min, pela Rue Saint-Honoré e a Rue du Louvre
-- Pizzaria franco-italiana de bairro, com mesa, terraço e reserva. Pizza e
-  massa, longe dos 35 a 50 EUR por pessoa das brasseries da Rue de Rivoli
-- RESERVEM PARA OITO AINDA EM DEZEMBRO e confirmem na ligação as duas coisas
-  que não estão publicadas em lugar nenhum: se abrem em 1º de janeiro e se
-  sentam oito numa mesa só
-- Jantar em Paris começa a ser servido às 19h. PEÇAM O PRIMEIRO HORÁRIO QUE A
-  CASA DER: entre o fim da hora azul, às 17h30, e a abertura, não há onde se
-  abrigar por perto. O Carrousel du Louvre não abre no feriado
+16h00 às 19h00 — PATINAÇÃO NO GRAND PALAIS DE GLACE, só para os dois
+- Saída do pátio às 15h30. Estação PALAIS ROYAL–MUSÉE DU LOUVRE, LINHA 1,
+  direção La Défense: Tuileries -> Concorde -> CHAMPS-ÉLYSÉES-CLEMENCEAU,
+  3 estações. Dali são 5 min a pé
+- Grand Palais, 3 Avenue du Général Eisenhower, 75008. Temporada de 12/12/2026
+  a 06/01/2027; só 24 e 31/12 fecham mais cedo
+- Bilhete "Après-midi jusqu'à 19h00", entrada no horário escolhido (16h00) e
+  sem limite de duração até as 19h: até 3 horas de gelo
+- Preços da tarde: adulto ou criança a partir de 10 anos 32 EUR, criança de
+  menos de 10 anos 18 EUR, sênior 65+ 26 EUR. Patins inclusos
+- Luvas obrigatórias na pista. Bolsas até 30x40x20 cm, com armários. A pista
+  não tem monitor; menores de 14 anos patinam com um adulto responsável
+- A decoração da edição 2026/2027 é de Harry Potter, com uma lua de 16 m sobre
+  a pista, e vale a temporada inteira
+- Só entra na área da pista quem tem ingresso, inclusive nos quiosques de
+  comida
 
-21h00 — Volta ao hotel
-- Estação LOUVRE-RIVOLI, a 4 min a pé do restaurante
-- LINHA 1, direção La Défense, até CONCORDE, 3 estações
-- Baldeação para a LINHA 8, direção Balard, até ÉCOLE MILITAIRE, 3 estações
-- Cerca de 25 min no total, com a baldeação
+18h00 — JANTAR: LE MEGÈVE, NO BALCON DE L'HORLOGE
+- Os seis saem da pirâmide às 17h30, pelo mesmo caminho da Linha 1 até
+  Champs-Élysées-Clemenceau. Os dois que patinam sobem quando saírem do gelo,
+  no máximo às 19h
+- Restaurante alpino na varanda do Grand Palais, sobre a pista. Entrada própria
+  pela fachada, sem ingresso de patinação
+- Raclette à vontade a 34 EUR por pessoa; tábuas de frios 14 a 16 EUR,
+  sobremesa 9 EUR, vinho da Savoie 8 EUR a taça. Preço infantil não publicado
+- Aberto das 18h às 23h. Reserva pelo site restaurant-lemegeve.fr ou pelo
+  telefone +33 1 47 59 57 14. RESERVEM PARA OITO ÀS 18h e confirmem se abrem em
+  1º de janeiro: o horário do feriado não está publicado
 
-SE A CASA FESTA NÃO ABRIR NO DIA 1º
-ATENÇÃO REAL: 1º de janeiro é o dia de menor funcionamento do ano em Paris,
-junto com 25 de dezembro. A maioria dos restaurantes fecha, e os que abrem
-lotam e cobram menu fixo de data. Por isso o plano B importa tanto quanto o
-plano A.
+20h30 — Volta ao hotel
+- Estação CHAMPS-ÉLYSÉES-CLEMENCEAU, a 5 min a pé
+- LINHA 13, direção Châtillon-Montrouge, até INVALIDES, 1 estação
+- Baldeação para a LINHA 8, direção Balard, até ÉCOLE MILITAIRE, 2 estações
+- Cerca de 20 min no total, com a baldeação
 
-PERTO DO LOUVRE, "ABERTO" E "SEM CARA DE TURISTA" PUXAM PARA LADOS OPOSTOS: os
-bistrôs de bairro fecham no feriado, e quem abre ali é brasserie de Rivoli, com
-menu de data a 35 a 50 EUR por pessoa. Para oito, são 150 a 250 EUR a mais do
-que o mercado.
-
-EM ORDEM DE CUSTO-BENEFÍCIO:
+SE O LE MEGÈVE NÃO ABRIR NO DIA 1º
 1. MERCADO DAS TUILERIES — funciona até 23h45 no dia 1º, sem reserva, atende
    oito pessoas em balcões. Tartiflette, raclette, crepe e vinho quente por uns
-   15 a 20 EUR por pessoa. É a opção que já está no roteiro
+   15 a 20 EUR por pessoa. Fica a 1 estação, Linha 1 até Concorde
 2. COMPRA DA RUE CLER NO DIA 31 E JANTAR NO HOTEL — a mais barata de todas, e a
    única que não depende de nada estar aberto
-3. RUE SAINTE-ANNE — 10 min a pé do pátio do Louvre, pela Avenue de l'Opéra. É
-   a rua japonesa de Paris: ramen e udon de 10 a 18 EUR, balcão cheio de
-   parisienses, nada de turismo. Higuma (32 bis), Sapporo Ramen (37),
-   Kunitora-ya (39), Laï Laï Ken (7)
-   CONFIRMEM NA VÉSPERA: 1º de janeiro é feriado grande no Japão também, e
-   parte das casas fecha nessa semana. A rua pode estar inteira aberta ou
-   inteira às escuras
-4. RESTAURANTE COM RESERVA FEITA SEMANAS ANTES — caro, e sem garantia de ser o
-   tipo de lugar que vocês procuram
 
-A SAMARITAINE SAIU DO ROTEIRO. Ela é a única loja grande aberta no dia 1º
-(12h às 20h, 9 Rue de la Monnaie) e serviria de abrigo aquecido no fim da
-tarde, mas os restaurantes de dentro são de preço alto e o dia passou a
-terminar no jantar da Casa Festa. Fica registrada aqui como recurso, caso o
-grupo precise de teto e banheiro entre 17h30 e 19h.
+A CASA FESTA SAIU DO ROTEIRO em 07/12/2026. A pizzaria da Rue Jean-Jacques
+Rousseau era o jantar do dia 1º antes da patinação; com o grupo terminando o
+dia no Grand Palais, o jantar passou para o Le Megève. A Rue Sainte-Anne, que
+era plano B por ficar perto do Louvre, também saiu: do Grand Palais ela não
+fica no caminho.
 
 Alternativa, se o grupo quiser mais um ponto no dia
 - A Ópera Garnier fica a 2 estações do Louvre pela Linha 1 até Palais Royal
