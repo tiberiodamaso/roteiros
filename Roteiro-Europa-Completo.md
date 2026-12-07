@@ -3334,22 +3334,14 @@ Manhã — sem pressa
   das 19h45. Vale a passada de 10 minutos: atravessem o Pavillon Sully, o arco
   central da fachada leste.
 
-O GRUPO SE DIVIDE ÀS 15h30
+15h30 — O GRUPO INTEIRO SAI DA PIRÂMIDE PARA O GRAND PALAIS
 Dois ingressos de patinação foram comprados para o Grand Palais de Glace, um
-adulto e a criança. Os outros seis ficam na pirâmide para a hora azul e
-reencontram os dois no jantar, no próprio Grand Palais.
-
-16h00 às 17h30 — A HORA AZUL, para os seis que não patinam
-- O sol se põe por volta das 17h00 em 1º de janeiro
-- Entre 16h30 e 17h30 a pirâmide acende por dentro enquanto o céu ainda tem cor
-- O CARROUSEL DU LOUVRE NÃO ABRE EM 1º DE JANEIRO. A galeria subterrânea sob o
-  pátio não serve de abrigo hoje. Vistam-se para ficar fora até as 17h30
-- Fechados no dia 1º: Galeries Lafayette (Haussmann e Champs-Élysées),
-  Printemps, Le Bon Marché, BHV e o Carrousel du Louvre. A única exceção é a
-  Samaritaine, 9 Rue de la Monnaie, 12h às 20h, a 10 min a pé
+adulto e a criança. Os oito vão juntos; lá os seis que não patinam passam a
+hora azul na Pont Alexandre III e todos se reencontram no jantar, no próprio
+Grand Palais. A hora azul na pirâmide saiu do roteiro.
 
 16h00 às 19h00 — PATINAÇÃO NO GRAND PALAIS DE GLACE, só para os dois
-- Saída do pátio às 15h30. Estação PALAIS ROYAL–MUSÉE DU LOUVRE, LINHA 1,
+- Saída do pátio às 15h30, o grupo inteiro. Estação PALAIS ROYAL–MUSÉE DU LOUVRE, LINHA 1,
   direção La Défense: Tuileries -> Concorde -> CHAMPS-ÉLYSÉES-CLEMENCEAU,
   3 estações. Dali são 5 min a pé
 - Grand Palais, 3 Avenue du Général Eisenhower, 75008. Temporada de 12/12/2026
@@ -3365,10 +3357,16 @@ reencontram os dois no jantar, no próprio Grand Palais.
 - Só entra na área da pista quem tem ingresso, inclusive nos quiosques de
   comida
 
+16h15 às 18h00 — PONT ALEXANDRE III, para os seis que não patinam
+- Da porta do Grand Palais, 5 min a pé pela Avenue Winston-Churchill
+- Da ponte se veem o domo dos Invalides ao sul e a Torre Eiffel a oeste. Entre
+  16h30 e 17h30 é a hora azul; o sol se põe às 17h01
+- Não há abrigo aberto por perto no feriado: o Petit Palais fecha em 1º de
+  janeiro. Vistam-se para ficar fora até as 18h
+
 18h00 — JANTAR: LE MEGÈVE, NO BALCON DE L'HORLOGE
-- Os seis saem da pirâmide às 17h30, pelo mesmo caminho da Linha 1 até
-  Champs-Élysées-Clemenceau. Os dois que patinam sobem quando saírem do gelo,
-  no máximo às 19h
+- Os seis voltam da Pont Alexandre III, 5 min a pé. Os dois que patinam sobem
+  quando saírem do gelo, no máximo às 19h
 - Restaurante alpino na varanda do Grand Palais, sobre a pista. Entrada própria
   pela fachada, sem ingresso de patinação
 - Raclette à vontade a 34 EUR por pessoa; tábuas de frios 14 a 16 EUR,
